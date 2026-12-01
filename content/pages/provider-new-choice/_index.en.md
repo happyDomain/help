@@ -15,7 +15,7 @@ When you want to add a domain, the first step is to determine at which host it i
 
 In this screen, you will be asked to select the host among the list of compatible hosts where you have your:
 
-![Compatible domain hosters](hosters-choice.png)
+![Compatible domain hosters](hosters-choice.webp)
 
 Once you have selected it, you are directed to the [Host connection settings]({{% relref "provider-update" %}}) screen.
 

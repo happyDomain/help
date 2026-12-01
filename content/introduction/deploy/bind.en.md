@@ -86,7 +86,7 @@ rndc reload
 
 Once BIND is well configured, you can link it to happyDomain using [the *Dynamic DNS* connector]({{% ref "/pages/provider-new-choice.md" %}}) :
 
-![The Dynamic DNS connector on the host selection page](/img/choose-dynamic-dns.png)
+![The Dynamic DNS connector on the host selection page](/img/choose-dynamic-dns.webp)
 
 Follow these steps:
 

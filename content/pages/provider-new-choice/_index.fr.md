@@ -14,6 +14,6 @@ La première étape lorsque vous souhaitez ajouter un domaine, est de détermine
 
 Dans cet écran, on vous demande de sélectionner, parmi la liste des hébergeurs compatibles (d'autres seront ajoutés plus tard, si vous ne trouvez pas le votre, contactez-nous !), l'hébergeur chez qui vous avez votre domaine :
 
-![Les hébergeurs de domaines compatibles](hosters-choice.png)
+![Les hébergeurs de domaines compatibles](hosters-choice.webp)
 
 Une fois que vous l'avez sélectionné, vous êtes dirigé vers l'écran [de paramétrage de la connexion à l'hébergeur]({{% relref "provider-update" %}}).

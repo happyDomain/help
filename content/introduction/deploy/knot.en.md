@@ -97,7 +97,7 @@ knotc reload
 
 Once `knot` well configured, you can link it to happyDomain using [the *Dynamic DNS* connector]({{% ref "/pages/provider-new-choice.md" %}}) :
 
-![The Dynamic DNS connector on the host selection page](/img/choose-dynamic-dns.png)
+![The Dynamic DNS connector on the host selection page](/img/choose-dynamic-dns.webp)
 
 Then fill in the form with the address where your `knot` server is accessible, then fill in the different *Key* fields with [the information from the `knot`'s `key` section](#shared-secret):
 
