@@ -30,6 +30,6 @@ Le *type d'enregistrement* `SPF` (RFC 4408) a été déprécié par la RFC 7208 
 
 Ce vérificateur n'a aucune option réglable par l'utilisateur. Le nom de domaine et le contenu de la zone sont renseignés automatiquement.
 
-## Dans happyDomain
+## Dans HappyDomain
 
 Activez ce vérificateur sur le domaine depuis la vue {{< relref "/pages/checks" >}} ; il s'exécute sur l'ensemble de la zone en une seule passe et ne nécessite aucune configuration. Utilisez ses constats comme une liste de nettoyage : chaque carte vous indique le type d'enregistrement à supprimer et ce qu'il convient, le cas échéant, de publier à la place.

@@ -33,10 +33,10 @@ The checker also exposes a metric, `domain_expiry_days_remaining`, labelled with
 | Critical threshold (days) | Days before expiry at which a critical alert is raised. Must be positive. | 7 |
 
 {{% callout style="info" title="Critical must be lower than warning" %}}
-The critical threshold must be strictly smaller than the warning threshold. happyDomain rejects a configuration where `critical_days` is greater than or equal to `warning_days`.
+The critical threshold must be strictly smaller than the warning threshold. HappyDomain rejects a configuration where `critical_days` is greater than or equal to `warning_days`.
 {{% /callout %}}
 
-## In happyDomain
+## In HappyDomain
 
 Enable this checker from the domain's **Checks** view; see {{< relref "/pages/checks" >}} for how to configure and schedule checks. The domain name is filled in automatically.
 

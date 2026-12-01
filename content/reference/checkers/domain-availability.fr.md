@@ -28,6 +28,6 @@ Le statut est volontairement inversé par rapport à la convention habituelle. R
 
 Ce vérificateur ne propose aucune option configurable. Le nom de domaine surveillé est fourni automatiquement.
 
-## Dans happyDomain
+## Dans HappyDomain
 
 Contrairement aux autres vérificateurs de niveau domaine, **Disponibilité du domaine** n'est pas planifié sur les domaines que vous gérez. Il est piloté par la liste dédiée de surveillance de disponibilité. Consultez {{< relref "/pages/domain-availability" >}} pour savoir comment ajouter un domaine à surveiller, et {{< relref "/pages/checks" >}} pour le fonctionnement général des vérifications.

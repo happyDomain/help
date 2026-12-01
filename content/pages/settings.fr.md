@@ -2,12 +2,12 @@
 date: 2026-06-10T12:00:00+02:00
 title: Votre compte et vos réglages
 weight: 2000
-description: "Gérez votre compte happyDomain et personnalisez l'interface : langue, aide des champs, confirmation, affichage des zones, mot de passe et suppression du compte"
+description: "Gérez votre compte HappyDomain et personnalisez l'interface : langue, aide des champs, confirmation, affichage des zones, mot de passe et suppression du compte"
 aliases:
     me
 ---
 
-happyDomain vous permet de gérer votre compte et d'ajuster le comportement de l'interface. Vos préférences sont enregistrées avec votre compte ; vous les retrouvez ainsi sur chaque appareil depuis lequel vous vous connectez.
+HappyDomain vous permet de gérer votre compte et d'ajuster le comportement de l'interface. Vos préférences sont enregistrées avec votre compte ; vous les retrouvez ainsi sur chaque appareil depuis lequel vous vous connectez.
 
 Vous accédez à cette page en cliquant sur le lien « Mon compte » dans le menu en haut. Chaque option est décrite ci-dessous.
 
@@ -15,7 +15,7 @@ Vous accédez à cette page en cliquant sur le lien « Mon compte » dans le men
 
 ## Langue
 
-Choisissez la langue utilisée dans toute l'interface. La liste contient toutes les langues actuellement disponibles sur votre instance happyDomain. Le changement prend effet dès l'enregistrement.
+Choisissez la langue utilisée dans toute l'interface. La liste contient toutes les langues actuellement disponibles sur votre instance HappyDomain. Le changement prend effet dès l'enregistrement.
 
 ## Aide des champs
 
@@ -30,7 +30,7 @@ Choisissez le niveau d'accompagnement adapté à votre aisance avec le DNS.
 
 ## Confirmation avant application
 
-Lorsque vous publiez des modifications chez votre fournisseur DNS, happyDomain peut afficher une étape de confirmation au préalable. Ce réglage décide du moment :
+Lorsque vous publiez des modifications chez votre fournisseur DNS, HappyDomain peut afficher une étape de confirmation au préalable. Ce réglage décide du moment :
 
 - **Demander en cas de différences inattendues** : la confirmation n'apparaît que lorsque les modifications diffèrent de ce qui était attendu.
 - **Toujours demander** : une confirmation est systématiquement affichée avant l'application.
@@ -68,8 +68,8 @@ Il n'est pour l'instant pas possible de changer l'adresse électronique de votre
 
 ## Supprimer son compte
 
-La dernière partie de la page vous permet de supprimer votre compte happyDomain.
+La dernière partie de la page vous permet de supprimer votre compte HappyDomain.
 
 Une fois la suppression validée, votre compte ne sera plus accessible et l'ensemble des données vous appartenant sera supprimé peu de temps après, lors d'un nettoyage régulier de la base de données.
 
-À partir du moment où vous supprimez votre compte, vos domaines continueront de répondre selon la dernière mise à jour que vous avez effectué sur happyDomain. La suppression n'affectera pas les données distribuées.
+À partir du moment où vous supprimez votre compte, vos domaines continueront de répondre selon la dernière mise à jour que vous avez effectué sur HappyDomain. La suppression n'affectera pas les données distribuées.

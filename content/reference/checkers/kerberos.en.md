@@ -44,6 +44,6 @@ The HTML report surfaces the most common misconfigurations with a direct remedia
 | Require strong enctypes | When enabled, realms advertising only DES/RC4 are flagged as Critical. | `true` |
 | Max tolerated clock skew (seconds) | Default Kerberos tolerance is 300 s; tighter values surface drift earlier. | `300` |
 
-## In happyDomain
+## In HappyDomain
 
 Enable the Kerberos checker from the **Checks** tab of a Kerberos service. The realm domain is filled in automatically; supply a principal and password only if you want the authenticated TGT/TGS round-trip to run. See {{< relref "/pages/checks" >}} for the full workflow.

@@ -35,7 +35,7 @@ The DNS-resolution signals (NXDOMAIN, SERVFAIL, empty answer) work on their own.
 |--------|---------|---------|
 | Skip live DNS resolution | When set, the checker only reports the static structure of pointer records (offline analysis), without resolving targets. | `false` |
 
-## In happyDomain
+## In HappyDomain
 
 Enable this checker on the domain from the {{< relref "/pages/checks" >}} view; the domain name and zone content are filled in automatically. Because it is zone-scoped, it runs over the whole zone in a single pass.
 

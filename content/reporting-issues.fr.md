@@ -7,12 +7,12 @@ weight: 30
 
 **Dites-le nous en une phrase, cela suffit.** Nous reviendrons vers vous si nous avons besoin de plus.
 
-Étant donné la diversité des configurations DNS et des hébergeurs, nous ne pouvons pas tester toutes les situations possibles : vos signalements sont ce qui permet à happyDomain de s'améliorer pour tout le monde.
+Étant donné la diversité des configurations DNS et des hébergeurs, nous ne pouvons pas tester toutes les situations possibles : vos signalements sont ce qui permet à HappyDomain de s'améliorer pour tout le monde.
 Ne passez pas votre soirée à enquêter avant de nous écrire, et n'ayez pas peur de signaler quelque chose qui s'avérerait ne pas être un bug : nous préférons de loin lire un signalement trop court que ne jamais entendre parler du problème.
 
 Où signaler :
 
-- depuis happyDomain lui-même : **Signaler un problème**, dans le menu utilisateur, ou directement sur un message d'erreur inattendue, auquel cas l'erreur en question accompagne votre signalement. happyDomain remplit les détails techniques pour vous, vous n'avez qu'à décrire ce que vous faisiez ;
+- depuis HappyDomain lui-même : **Signaler un problème**, dans le menu utilisateur, ou directement sur un message d'erreur inattendue, auquel cas l'erreur en question accompagne votre signalement. HappyDomain remplit les détails techniques pour vous, vous n'avez qu'à décrire ce que vous faisiez ;
 - directement sur la forge que vous préférez, nous les lisons toutes : [GitHub](https://github.com/happyDomain/happydomain/issues), [GitLab](https://gitlab.com/happyDomain/happydomain/-/issues), [Framagit](https://framagit.org/happyDomain/happydomain/-/issues) ou [Codeberg](https://codeberg.org/happyDomain/happyDomain/issues) ;
 - par email à [contact@happydomain.org](mailto:contact@happydomain.org), si vous n'avez de compte sur aucune forge (la fenêtre **Signaler un problème** peut préparer cet email pour vous) ;
 - sur le [canal Matrix](https://matrix.to/#/#happyDNS:matrix.org), si vous préférez simplement en discuter ;
@@ -21,7 +21,7 @@ Où signaler :
 
 ## Le bouton *Signaler un problème*
 
-happyDomain garde en mémoire les erreurs qu'il rencontre au fil de votre utilisation.
+HappyDomain garde en mémoire les erreurs qu'il rencontre au fil de votre utilisation.
 Lorsque vous ouvrez **Signaler un problème**, il prépare un rapport contenant votre version, votre navigateur et ces erreurs, puis ouvre un ticket pré-rempli sur la forge de votre choix, ou copie le tout dans votre presse-papier si vous préférez le coller ailleurs.
 
 Vous pouvez relire et modifier ces détails avant de les envoyer : ils ne contiennent ni mot de passe, ni clé d'API, ni nom de domaine.
@@ -31,9 +31,9 @@ Vous pouvez relire et modifier ces détails avant de les envoyer : ils ne contie
 
 Tout ce qui suit est facultatif, et nous ne vous le demanderons que si le signalement en a besoin.
 
-### Les journaux d'happyDomain
+### Les journaux d'HappyDomain
 
-De nombreux bugs laissent une trace côté serveur, et une erreur comme `NetworkError` dans votre navigateur correspond souvent à un plantage d'happyDomain.
+De nombreux bugs laissent une trace côté serveur, et une erreur comme `NetworkError` dans votre navigateur correspond souvent à un plantage d'HappyDomain.
 Le texte complet d'un tel plantage nous indique exactement quelle ligne a cassé.
 
 Avec Docker Compose, depuis le répertoire contenant votre `docker-compose.yml` :

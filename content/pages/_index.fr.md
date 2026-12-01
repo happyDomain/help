@@ -5,7 +5,7 @@ type: chapter
 weight: 10
 ---
 
-Cette section présente happyDomain fonctionnalité par fonctionnalité, en suivant le
+Cette section présente HappyDomain fonctionnalité par fonctionnalité, en suivant le
 parcours d'un nouvel utilisateur : de la création de son compte jusqu'à la publication
 d'une zone entièrement gérée.
 
@@ -14,7 +14,7 @@ Vous commencez par [créer un compte]({{% relref "signup" %}}) et
 [tableau de bord]({{% relref "domains" %}}) qui centralise tous vos domaines.
 
 Avant d'importer un domaine, vous raccordez un [hébergeur]({{% relref "provider-list" %}}) :
-happyDomain l'[ajoute]({{% relref "provider-new-choice" %}}) et le
+HappyDomain l'[ajoute]({{% relref "provider-new-choice" %}}) et le
 [configure]({{% relref "provider-update" %}}) pour vous, quelles que soient ses
 [particularités]({{% relref "provider-features" %}}).
 
@@ -26,7 +26,7 @@ examinée avant que vous ne la [publiiez]({{% relref "publish-changes" %}}),
 et l'[historique]({{% relref "domain-history" %}}) garde la trace de tout. Vous pouvez aussi
 [importer ou exporter]({{% relref "import-export" %}}) la zone entière sous forme de fichier standard.
 
-happyDomain vous aide également à garder un œil sur vos domaines, grâce à la
+HappyDomain vous aide également à garder un œil sur vos domaines, grâce à la
 [surveillance et aux vérifications]({{% relref "checks" %}}), aux
 [recherches de disponibilité]({{% relref "domain-availability" %}}) et à
 l'[outil de test de domaine]({{% relref "tools-client" %}}).

@@ -31,6 +31,6 @@ An open `AXFR` lets anyone download the entire zone, exposing your internal nami
 
 This checker has no user-tunable options: it runs a fixed set of probes against each resolved name-server address.
 
-## In happyDomain
+## In HappyDomain
 
 Enable the Name-server restrictions checker from the **Checks** tab of an Origin service. See {{< relref "/pages/checks" >}} for the full workflow. For the broader health and agreement of those same authoritative servers, see {{< relref "/reference/checkers/authoritative-consistency" >}}.

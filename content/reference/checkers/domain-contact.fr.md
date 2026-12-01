@@ -37,7 +37,7 @@ Les comparaisons sont exactes et insensibles à la casse. Le masquage est détec
 Si ni le nom, ni l'organisation, ni l'adresse e-mail attendus ne sont renseignés, le vérificateur n'a rien à comparer et rapporte un statut *Inconnu*. Renseignez au moins une valeur attendue pour que la vérification ait du sens.
 {{% /callout %}}
 
-## Dans happyDomain
+## Dans HappyDomain
 
 Activez ce vérificateur depuis la vue **Vérifications** du domaine ; consultez {{< relref "/pages/checks" >}} pour savoir comment configurer et planifier les vérifications. Le nom de domaine est renseigné automatiquement.
 

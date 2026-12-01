@@ -4,11 +4,11 @@ title: "View change history"
 weight: 1500
 ---
 
-Every time you [publish changes]({{% relref "publish-changes" %}}) with happyDomain, they are recorded in a log. This log allows you to easily retrieve the status of your domains as they were previously deployed, and to see when you made each change.
+Every time you [publish changes]({{% relref "publish-changes" %}}) with HappyDomain, they are recorded in a log. This log allows you to easily retrieve the status of your domains as they were previously deployed, and to see when you made each change.
 
 ## Opening the history
 
-From your domain's page, open the **History** entry in the menu. happyDomain displays every recorded version of the zone, from the most recent at the top to the oldest at the bottom.
+From your domain's page, open the **History** entry in the menu. HappyDomain displays every recorded version of the zone, from the most recent at the top to the oldest at the bottom.
 
 <!-- TODO: screenshot of the history page -->
 
@@ -28,7 +28,7 @@ If a message was attached when the changes were published, it appears below the 
 
 ## Viewing the zone at a given time
 
-To inspect the full content of the zone as it was for a given version, click the eye button next to its date. happyDomain opens that version in read-only mode, so you can browse all the records exactly as they were at that moment.
+To inspect the full content of the zone as it was for a given version, click the eye button next to its date. HappyDomain opens that version in read-only mode, so you can browse all the records exactly as they were at that moment.
 
 ## Comparing two versions
 

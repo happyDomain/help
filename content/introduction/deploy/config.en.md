@@ -4,11 +4,11 @@ title: Configuration
 weight: 20
 ---
 
-happyDomain respects the methodology [*12 factor*](https://12factor.net/) and allows to act on the application configuration in several ways.
+HappyDomain respects the methodology [*12 factor*](https://12factor.net/) and allows to act on the application configuration in several ways.
 
-## How do I configure happyDomain?
+## How do I configure HappyDomain?
 
-It is possible to configure happyDomain in three different ways: configuration file, environment, command line. All options are available for each of these mechanisms.
+It is possible to configure HappyDomain in three different ways: configuration file, environment, command line. All options are available for each of these mechanisms.
 
 The precedence, when an option is defined by several mechanisms simultaneously, is that an option present in a configuration file will be overwritten by the environment, which will be overwritten by an option passed on the command line
 
@@ -42,7 +42,7 @@ leveldb-path=/var/lib/happydomain/db/
 
 ### Configuration by the environment
 
-When happyDomain is started, all variables beginning with `HAPPYDOMAIN_` are scanned for valid configuration options.
+When HappyDomain is started, all variables beginning with `HAPPYDOMAIN_` are scanned for valid configuration options.
 
 You can do the same thing as in the previous example, with the following environment variables:
 
@@ -80,7 +80,7 @@ Here is a list of the main options:
 ### General parameters
 
 `bind`
-: Bind port/socket to use to expose happyDomain.
+: Bind port/socket to use to expose HappyDomain.
 
 `admin-bind`
 : Bind port/socket to use to expose the administration API.
@@ -133,7 +133,7 @@ We use [`go-mail`](https://github.com/go-mail/mail) as a library to send mails.
 `mail-from`
 : Defines the name and address of the sender of emails sent by the service. Accepts either a bare address (`info@domain.com`) or a display name followed by the address in angle brackets (`Domain <info@domain.com>`). For example, on the command line: `-mail-from "Domain <info@domain.com>"`; through the environment: `HAPPYDOMAIN_MAIL_FROM="Domain <info@domain.com>"`.
 
-Note that without the `mail-smtp-*` options, happyDomain will use the `sendmail` binary to send mail. This can be coupled with the `msmtp` or `ssmtp` packages, for example, to set the parameters for the whole system.
+Note that without the `mail-smtp-*` options, HappyDomain will use the `sendmail` binary to send mail. This can be coupled with the `msmtp` or `ssmtp` packages, for example, to set the parameters for the whole system.
 
 `mail-smtp-host`
 : IP or host name of the SMTP server to use.

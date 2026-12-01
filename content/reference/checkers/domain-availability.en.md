@@ -28,6 +28,6 @@ The status is intentionally inverted compared with the usual convention. Reporti
 
 This checker has no user-tunable options. The watched domain name is supplied automatically.
 
-## In happyDomain
+## In HappyDomain
 
 Unlike the other domain-level checkers, **Domain availability** is not scheduled on the domains you manage. It is driven by the dedicated availability-watch list. See {{< relref "/pages/domain-availability" >}} for how to add a domain to watch, and {{< relref "/pages/checks" >}} for the general checks workflow.

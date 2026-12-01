@@ -4,11 +4,11 @@ title: "Voir l'historique des changements"
 weight: 1500
 ---
 
-À chaque fois que vous [publiez des modifications]({{% relref "publish-changes" %}}) avec happyDomain, celles-ci sont enregistrées dans un journal. Ce journal vous permet de retrouver facilement l'état de vos domaines tels qu'ils étaient déployés précédemment, et de voir quand vous avez fait chaque modification.
+À chaque fois que vous [publiez des modifications]({{% relref "publish-changes" %}}) avec HappyDomain, celles-ci sont enregistrées dans un journal. Ce journal vous permet de retrouver facilement l'état de vos domaines tels qu'ils étaient déployés précédemment, et de voir quand vous avez fait chaque modification.
 
 ## Ouvrir l'historique
 
-Depuis la page de votre domaine, ouvrez l'entrée **Historique** dans le menu. happyDomain affiche toutes les versions enregistrées de la zone, de la plus récente en haut à la plus ancienne en bas.
+Depuis la page de votre domaine, ouvrez l'entrée **Historique** dans le menu. HappyDomain affiche toutes les versions enregistrées de la zone, de la plus récente en haut à la plus ancienne en bas.
 
 <!-- TODO: capture d'écran de la page d'historique -->
 
@@ -28,7 +28,7 @@ Si un message a été associé lors de la publication des changements, il appara
 
 ## Voir la zone à un instant donné
 
-Pour examiner le contenu complet de la zone tel qu'il était pour une version donnée, cliquez sur le bouton en forme d'œil situé à côté de sa date. happyDomain ouvre cette version en lecture seule, ce qui vous permet de parcourir tous les enregistrements exactement tels qu'ils étaient à ce moment.
+Pour examiner le contenu complet de la zone tel qu'il était pour une version donnée, cliquez sur le bouton en forme d'œil situé à côté de sa date. HappyDomain ouvre cette version en lecture seule, ce qui vous permet de parcourir tous les enregistrements exactement tels qu'ils étaient à ce moment.
 
 ## Comparer deux versions
 

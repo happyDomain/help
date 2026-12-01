@@ -29,6 +29,6 @@ Le vérificateur **Ping (ICMP)** mesure l'accessibilité réseau de base des adr
 | Seuil critique de perte de paquets (%) (`criticalPacketLoss`) | Taux de perte au-dessus duquel la vérification est critique. | 50 |
 | Nombre de pings à envoyer (`count`) | Requêtes echo ICMP envoyées par cible. | 5 |
 
-## Dans happyDomain
+## Dans HappyDomain
 
 C'est un vérificateur de niveau service : configurez-le depuis l'onglet **Vérifications** du service « Serveur » sur le sous-domaine concerné. Son intervalle par défaut court le rend adapté à une surveillance d'accessibilité légère et fréquente. Pour le fonctionnement général de la configuration et de la lecture des vérifications, voir {{< relref "/pages/checks" >}}.

@@ -22,7 +22,7 @@ The checker runs a chain of rules, from structural sanity through query success 
 | `ptr.query_succeeded` | The PTR query returns NOERROR from the authoritative servers. | Critical |
 | `ptr.record_present` | At least one PTR record is served at the owner name. | Critical |
 | `ptr.single_record` | Flags more than one PTR on the same IP (RFC 1912 §2.1 recommends exactly one). | Warning |
-| `ptr.declared_match` | The PTR target served authoritatively matches the target declared in happyDomain. | Critical |
+| `ptr.declared_match` | The PTR target served authoritatively matches the target declared in HappyDomain. | Critical |
 | `ptr.target_syntax_valid` | The PTR target is a syntactically valid hostname (RFC 952/1123). | Critical |
 | `ptr.generic_hostname` | Flags PTR targets that embed the IP or match common ISP auto-generated patterns. | Warning |
 | `ptr.target_resolves` | The PTR target resolves to at least one A or AAAA record. | Critical / Warning |
@@ -45,7 +45,7 @@ Forward-Confirmed Reverse DNS means the chain rounds back to itself: the IP's PT
 | Minimum PTR TTL (seconds) | PTR records with a TTL below this threshold are flagged as a warning. | `300` |
 | Flag generic-looking PTR hostnames | When enabled, PTR targets embedding the dotted IP or matching common ISP auto-generated patterns warn. | `true` |
 
-## In happyDomain
+## In HappyDomain
 
 Add the PTR service to the subdomain holding the reverse record, then enable this checker from that service's **Checks** tab. See {{< relref "/pages/checks" >}} for configuring and scheduling checks. The reverse zone, the PTR record and the declared target are filled in automatically from the service.
 

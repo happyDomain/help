@@ -6,7 +6,7 @@ description: "Valide les clés OpenPGP (OPENPGPKEY) et les certificats S/MIME (S
 weight: 230
 ---
 
-Le vérificateur de **clés de messagerie** (nommé *OPENPGPKEY & SMIMEA* dans happyDomain) valide les clés cryptographiques qu'un domaine publie dans le DNS afin que ses correspondants puissent chiffrer le courrier destiné à ses utilisateurs. Il couvre deux types d'enregistrements de style DANE :
+Le vérificateur de **clés de messagerie** (nommé *OPENPGPKEY & SMIMEA* dans HappyDomain) valide les clés cryptographiques qu'un domaine publie dans le DNS afin que ses correspondants puissent chiffrer le courrier destiné à ses utilisateurs. Il couvre deux types d'enregistrements de style DANE :
 
 - **`OPENPGPKEY`** ([RFC 7929](https://www.rfc-editor.org/rfc/rfc7929)) : la clé publique OpenPGP d'un utilisateur, publiée sous un nom haché du propriétaire, sous `._openpgpkey.<zone>`.
 - **`SMIMEA`** ([RFC 8162](https://www.rfc-editor.org/rfc/rfc8162)) : le certificat S/MIME d'un utilisateur, publié sous un nom haché du propriétaire, sous `._smimecert.<zone>`.
@@ -73,13 +73,13 @@ Ce vérificateur valide la publication DNS ainsi que la structure et les métado
 | `requireDNSSEC` | Si faux, un drapeau `AD` absent devient un Avertissement plutôt qu'un Critique. | true |
 | `requireEmailProtection` | Si faux, une EKU `emailProtection` absente devient un Avertissement plutôt qu'un Critique. | true |
 
-L'origine de la zone, le sous-domaine, le service et le type de service sont préremplis par happyDomain.
+L'origine de la zone, le sous-domaine, le service et le type de service sont préremplis par HappyDomain.
 
 {{% callout style="info" title="Interrogez un résolveur validant" %}}
 L'authenticité des enregistrements étant déléguée au DNSSEC, exécutez ce vérificateur contre un résolveur en qui vous avez confiance pour effectuer la validation DNSSEC, afin que le drapeau `AD` reflète une validation réelle.
 {{% /callout %}}
 
-## Dans happyDomain
+## Dans HappyDomain
 
 Activez ce vérificateur depuis l'onglet **Vérifications** du service OpenPGP ou S/MIME concerné. Voir {{< relref "/pages/checks" >}} pour le fonctionnement général.
 

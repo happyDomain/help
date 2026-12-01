@@ -39,6 +39,6 @@ Le vérificateur effectue, dans l'ordre : la recherche NAPTR (`SIP+D2U`, `SIP+D2
 | Sonder `_sip._tcp` | Faut-il sonder le transport TCP. | `true` |
 | Sonder `_sips._tcp` (TLS) | Faut-il sonder le transport TLS. | `true` |
 
-## Dans happyDomain
+## Dans HappyDomain
 
 Activez le vérificateur SIP depuis l'onglet **Vérifications** d'un service SIP. Le domaine est renseigné automatiquement. Consultez {{< relref "/pages/checks" >}} pour le fonctionnement complet, et {{< relref "/reference/checkers/tls" >}} pour la posture des certificats des points d'accès `_sips._tcp`.

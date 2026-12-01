@@ -1,18 +1,18 @@
 ---
 date: 2020-11-23T12:59:49+01:00
-title: happyDomain
+title: HappyDomain
 description: "L'interface des noms de domaine."
 author: nemunaire
 type: home
 ---
 
-happyDomain est une interface qui centralise vos noms de domaines et réduit les points de friction habituels.
+HappyDomain est une interface qui centralise vos noms de domaines et réduit les points de friction habituels.
 Notre interface centralise vos domaines et inclut toutes les fonctionnalités que l'on attendrait en 2025 pour gérer ses domaines sans peine.
 
-Nous avons construit happyDomain parce que nous voulons faire gagner du temps aux équipes opérationnelles en leur donnant des superpouvoirs :
+Nous avons construit HappyDomain parce que nous voulons faire gagner du temps aux équipes opérationnelles en leur donnant des superpouvoirs :
 avoir toute la puissances des noms de domaines, sans devoir lire et apprendre toutes les nouvelles normes, en restant focalisé sur les besoins.
 
-Voici un aperçu des principales fonctionnalités d'happyDomain :
+Voici un aperçu des principales fonctionnalités d'HappyDomain :
 
 - regrouper les noms de domaines de plus de 45 prestataires de nom de domaine ou serveurs faisant autorité,
 - abstraire toute la complexité technique en une vue logique,
@@ -30,7 +30,7 @@ Voici un aperçu des principales fonctionnalités d'happyDomain :
 Nous sommes un projet libre : vous pouvez utiliser l'interface officielle disponible sur [`www.happydomain.org`](https://www.happydomain.org/), ou bien l'installer chez vous.
 Le code source est disponible sur [framagit](https://framagit.org/happyDomain/), [GitLab](https://gitlab.com/happyDomain/) ou encore [GitHub](https://github.com/happyDomain/) : vous pouvez le consulter, le copier, donner votre avis, rapporter des bugs ou y apporter des modifications, à votre guise.
 
-![La page d'accueil d'happyDomain: gardez un œil sur tous vos domaines](https://www.happydomain.org/img/screenshots/domains-list.webp)
+![La page d'accueil d'HappyDomain: gardez un œil sur tous vos domaines](https://www.happydomain.org/img/screenshots/domains-list.webp)
 
 ---
 

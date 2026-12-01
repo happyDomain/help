@@ -38,6 +38,6 @@ This checker is **zone-level**: it operates on the full content of a reverse zon
 FCrDNS means the `PTR` target, looked up forward, resolves back to the original IP address. A `PTR` that points to a host whose `A`/`AAAA` does not include that IP fails the round-trip and is treated as a misconfiguration by many mail and SSH servers.
 {{% /callout %}}
 
-## In happyDomain
+## In HappyDomain
 
 Enable the Reverse zone checker on a reverse (`in-addr.arpa` / `ip6.arpa`) domain from its **Checks** view. See {{< relref "/pages/checks" >}} for the full workflow.

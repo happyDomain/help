@@ -6,7 +6,7 @@ description: "Send a real test message from your domain to a happyDeliver instan
 weight: 210
 ---
 
-The **Outbound deliverability** checker (named *Outbound deliverability (via happyDeliver)* in happyDomain) measures how a message sent **from your domain** would actually fare on its way to a recipient's inbox. Rather than inspecting DNS records in isolation, it drives an external [happyDeliver](https://git.nemunai.re/happyDomain/happyDeliver) instance to perform an end-to-end test.
+The **Outbound deliverability** checker (named *Outbound deliverability (via happyDeliver)* in HappyDomain) measures how a message sent **from your domain** would actually fare on its way to a recipient's inbox. Rather than inspecting DNS records in isolation, it drives an external [happyDeliver](https://git.nemunai.re/happyDomain/happyDeliver) instance to perform an end-to-end test.
 
 This checker is **service-level**: it is attached to a service (typically the mail configuration of a subdomain) and needs SMTP credentials to send the test message on your behalf.
 
@@ -41,7 +41,7 @@ Each section rule compares happyDeliver's score for that section against a confi
 
 A separate `happydeliver.lifecycle` rule reports the outcome of the run itself: **OK** when the message was analysed, **Critical** when the test address could not be allocated, the message could not be sent, or happyDeliver returned a wait/fetch/parse error, and **Warning** when the message was not analysed before the timeout elapsed.
 
-Each section minimum can be tuned through its own `min_score_<section>` rule option in the happyDomain interface.
+Each section minimum can be tuned through its own `min_score_<section>` rule option in the HappyDomain interface.
 
 ## Options
 
@@ -78,8 +78,8 @@ Each section minimum can be tuned through its own `min_score_<section>` rule opt
 | happyDeliver instance URL (`happydeliver_url`) | Base URL of the happyDeliver API. | (admin) |
 | happyDeliver API token (`happydeliver_token`) | Bearer token for the happyDeliver API. | (admin) |
 
-## In happyDomain
+## In HappyDomain
 
-Enable this checker from the service's **Checks** tab and provide the SMTP submission details so happyDomain can send the test message. See {{< relref "/pages/checks" >}} for the general workflow of scheduling and reading checks.
+Enable this checker from the service's **Checks** tab and provide the SMTP submission details so HappyDomain can send the test message. See {{< relref "/pages/checks" >}} for the general workflow of scheduling and reading checks.
 
 Because deliverability depends heavily on your anti-spoofing posture, pair this checker with a well-configured {{< relref "/reference/services/email" >}} setup (SPF, DKIM and DMARC). For the DNSSEC half of your domain's trust chain, see {{< relref "/reference/checkers/dnssec" >}}.

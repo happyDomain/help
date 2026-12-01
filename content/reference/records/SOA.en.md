@@ -2,7 +2,7 @@
 date: 2021-01-12T21:38:49+02:00
 author: Frederic
 title: SOA (Start Of Authority)
-description: "Understand the Start Of Authority record, the mandatory record at the apex of every DNS zone, and how happyDomain manages it for you."
+description: "Understand the Start Of Authority record, the mandatory record at the apex of every DNS zone, and how HappyDomain manages it for you."
 weight: 10
 aliases:
     /records/SOA
@@ -24,14 +24,14 @@ The SOA record gathers seven values:
 | **Expire** | How long (in seconds) a secondary keeps serving the zone when it cannot reach the primary, before considering the data stale. |
 | **Minimum** (negative-cache TTL) | The duration for which resolvers cache negative answers (NXDOMAIN), per [RFC 2308](https://www.rfc-editor.org/rfc/rfc2308). |
 
-## The SOA in happyDomain
+## The SOA in HappyDomain
 
-happyDomain does not present the SOA as a standalone record to edit field by field. Instead, the apex of your zone is modelled as an **Origin** service, which groups the SOA together with the zone's name servers (NS records). You will therefore find the SOA at the root of your domain, alongside the list of authoritative name servers, rather than in a separate form.
+HappyDomain does not present the SOA as a standalone record to edit field by field. Instead, the apex of your zone is modelled as an **Origin** service, which groups the SOA together with the zone's name servers (NS records). You will therefore find the SOA at the root of your domain, alongside the list of authoritative name servers, rather than in a separate form.
 
-The **serial** is, in most cases, handled automatically. When you publish your changes, many DNS providers manage the serial themselves: happyDomain detects this capability and re-reads the zone after publication to reflect the serial the provider actually assigned. You normally do not need (nor are you expected) to set it by hand.
+The **serial** is, in most cases, handled automatically. When you publish your changes, many DNS providers manage the serial themselves: HappyDomain detects this capability and re-reads the zone after publication to reflect the serial the provider actually assigned. You normally do not need (nor are you expected) to set it by hand.
 
 {{% callout style="info" title="What you can and cannot change" %}}
-The exact behaviour depends on your DNS provider. Some providers expose the full SOA and let happyDomain submit its values; others manage the SOA serial — and sometimes the other timers — on their side. When the provider takes care of the serial, any value happyDomain shows for it simply reflects the published state and is refreshed automatically.
+The exact behaviour depends on your DNS provider. Some providers expose the full SOA and let HappyDomain submit its values; others manage the SOA serial — and sometimes the other timers — on their side. When the provider takes care of the serial, any value HappyDomain shows for it simply reflects the published state and is refreshed automatically.
 {{% /callout %}}
 
 For more on how the apex and other groupings are represented, see the {{< relref "../services" >}} chapter.

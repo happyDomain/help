@@ -6,7 +6,7 @@ description: "Validate DNS-published OpenPGP keys (OPENPGPKEY) and S/MIME certif
 weight: 230
 ---
 
-The **Mail keys** checker (named *OPENPGPKEY & SMIMEA* in happyDomain) validates the cryptographic keys a domain publishes in DNS so that correspondents can encrypt mail to its users. It covers two DANE-style record types:
+The **Mail keys** checker (named *OPENPGPKEY & SMIMEA* in HappyDomain) validates the cryptographic keys a domain publishes in DNS so that correspondents can encrypt mail to its users. It covers two DANE-style record types:
 
 - **`OPENPGPKEY`** ([RFC 7929](https://www.rfc-editor.org/rfc/rfc7929)) — an individual user's OpenPGP public key, published under an owner-hashed name below `._openpgpkey.<zone>`.
 - **`SMIMEA`** ([RFC 8162](https://www.rfc-editor.org/rfc/rfc8162)) — a user's S/MIME certificate, published under an owner-hashed name below `._smimecert.<zone>`.
@@ -73,13 +73,13 @@ This checker validates DNS publication and the structure and metadata of the key
 | `requireDNSSEC` | When false, a missing `AD` flag is a Warning instead of Critical. | true |
 | `requireEmailProtection` | When false, a missing `emailProtection` EKU is a Warning instead of Critical. | true |
 
-The domain origin, subdomain, service and service type are auto-filled by happyDomain.
+The domain origin, subdomain, service and service type are auto-filled by HappyDomain.
 
 {{% callout style="info" title="Query a validating resolver" %}}
 Because record authenticity is delegated to DNSSEC, run this checker against a resolver you trust to perform DNSSEC validation, so the `AD` flag reflects a real validation.
 {{% /callout %}}
 
-## In happyDomain
+## In HappyDomain
 
 Enable this checker from the **Checks** tab of the relevant OpenPGP or S/MIME service. See {{< relref "/pages/checks" >}} for the general workflow.
 

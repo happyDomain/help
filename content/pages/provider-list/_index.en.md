@@ -18,5 +18,5 @@ This page shows only the list of registries and domain hosts you have added to y
 
 You can add a new host by clicking on the "+" button at the top of the page.
 
-By clicking on a row of the table, you will access [the parameters used by happyDomain to contact this host]({{% relref "provider-update" %}}).
+By clicking on a row of the table, you will access [the parameters used by HappyDomain to contact this host]({{% relref "provider-update" %}}).
 This is where you'll be able to modify the name you gave to this host, and where you'll be able to modify the access parameters.

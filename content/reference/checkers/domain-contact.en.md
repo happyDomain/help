@@ -37,7 +37,7 @@ Comparisons are case-insensitive and exact. Redaction is detected from common ma
 If none of the expected name, organization or email is set, the checker has nothing to compare and reports an *Unknown* status. Set at least one expected value for the check to be meaningful.
 {{% /callout %}}
 
-## In happyDomain
+## In HappyDomain
 
 Enable this checker from the domain's **Checks** view; see {{< relref "/pages/checks" >}} for how to configure and schedule checks. The domain name is filled in automatically.
 

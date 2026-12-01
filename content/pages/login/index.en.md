@@ -3,7 +3,7 @@ date: 2026-06-10T12:00:00+02:00
 title: Log in
 author: nemunaire
 weight: 200
-description: "Sign in to happyDomain and recover a forgotten password"
+description: "Sign in to HappyDomain and recover a forgotten password"
 ---
 
 Once you have [created an account]({{% relref "signup" %}}) and validated your email address, you can sign in to access your domains.
@@ -12,7 +12,7 @@ Once you have [created an account]({{% relref "signup" %}}) and validated your e
 
 On the login page, enter the email address and password you chose at registration, then click **Go**.
 
-![The happyDomain login page](happydomain-login-page.webp)
+![The HappyDomain login page](happydomain-login-page.webp)
 
 If the credentials are correct, you are taken to your dashboard. If they are not, an error message is displayed: double-check your address and password and try again.
 
@@ -28,7 +28,7 @@ When the server is configured for it, an additional button lets you sign in thro
 
 If you no longer remember your password, click **Forgotten password?** below the login form.
 
-![The happyDomain forgotten password page](happydomain-forget-password-page.webp)
+![The HappyDomain forgotten password page](happydomain-forget-password-page.webp)
 
 Enter the email address of your account and click **Send the recovery link**. If an account matches, a message containing a recovery link is sent to that address.
 

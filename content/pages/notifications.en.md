@@ -6,7 +6,7 @@ weight: 2300
 description: "Receive alerts when your monitoring checks change state, and configure where and when those alerts are delivered"
 ---
 
-happyDomain can notify you when something changes on your domains. Notifications are driven by the [monitoring & checks]({{% relref "checks" %}}) system: whenever a checker changes status (for example from **OK** to **Warning**, or back to **OK** after a problem), happyDomain can deliver an alert to the channels you have configured.
+HappyDomain can notify you when something changes on your domains. Notifications are driven by the [monitoring & checks]({{% relref "checks" %}}) system: whenever a checker changes status (for example from **OK** to **Warning**, or back to **OK** after a problem), HappyDomain can deliver an alert to the channels you have configured.
 
 You manage notifications from the **Notifications** page in your account settings. It is organised into three tabs: **Channels**, **Preferences** and **History**.
 
@@ -15,7 +15,7 @@ You manage notifications from the **Notifications** page in your account setting
 
 ## What triggers a notification
 
-Notifications are tied to your checkers. happyDomain watches the status reported by each check and sends a notification when:
+Notifications are tied to your checkers. HappyDomain watches the status reported by each check and sends a notification when:
 
 - a check **degrades** to (or beyond) a severity you care about, for example reaching **Warning**, **Critical** or **Error**;
 - a check **recovers**, returning to a healthy state, if you have asked to be notified of recoveries.
@@ -29,7 +29,7 @@ A **channel** is a destination where notifications are sent. Open the **Channels
 
 To add one, click **Add**, choose a **Type**, give it a **Name** (so you can recognise it later) and fill in the type-specific fields. A channel can be **enabled** or disabled with a switch without deleting it.
 
-happyDomain offers the following channel types out of the box:
+HappyDomain offers the following channel types out of the box:
 
 ### Email
 
@@ -39,11 +39,11 @@ Sends notifications to an email address.
 
 ### Webhook
 
-Sends an HTTP request to a URL of your choice, which is useful to integrate happyDomain with chat tools, automation platforms or your own services.
+Sends an HTTP request to a URL of your choice, which is useful to integrate HappyDomain with chat tools, automation platforms or your own services.
 
 - **Webhook URL** (required): the endpoint that will receive the notification.
 - **Webhook headers**: optional custom HTTP headers (name/value pairs) to add to the request, for example an authorization header.
-- **Webhook secret**: an optional secret used to sign the request so the receiver can verify it really comes from happyDomain.
+- **Webhook secret**: an optional secret used to sign the request so the receiver can verify it really comes from HappyDomain.
 
 ### UnifiedPush
 
@@ -52,7 +52,7 @@ Delivers push notifications to your devices through a [UnifiedPush](https://unif
 - **UnifiedPush endpoint** (required): the endpoint URL provided by your UnifiedPush application.
 
 {{% callout style="info" title="Other channel types" icon="circle-info" %}}
-The list of available types depends on what the instance administrator has enabled. For types that happyDomain does not provide a dedicated form for, the editor falls back to a raw JSON configuration field.
+The list of available types depends on what the instance administrator has enabled. For types that HappyDomain does not provide a dedicated form for, the editor falls back to a raw JSON configuration field.
 {{% /callout %}}
 
 ### Testing a channel
@@ -105,7 +105,7 @@ A common setup is a single **Global** preference, pointing at one channel, with 
 
 ## History
 
-The **History** tab lists the notifications happyDomain has attempted to send. For each entry you can see:
+The **History** tab lists the notifications HappyDomain has attempted to send. For each entry you can see:
 
 - the target concerned;
 - the status transition (previous status → new status);

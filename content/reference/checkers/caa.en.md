@@ -37,6 +37,6 @@ This checker has no user-tunable options. Both inputs are filled in automaticall
 | Domain | The domain being checked (auto-filled, required). |
 | Service | The CAA policy service body (auto-filled). |
 
-## In happyDomain
+## In HappyDomain
 
 Add the CAA policy service to the relevant subdomain (usually the apex), then enable this checker from that service's **Checks** tab. See {{< relref "/pages/checks" >}} for configuring and scheduling checks. For the comparison to produce a verdict, a TLS-probing checker such as {{< relref "/reference/checkers/dane" >}} (or the standalone `checker-tls`) must have observed certificates on the target.

@@ -29,7 +29,7 @@ La comparaison tolère les différences de format : les espaces, tirets et tiret
 |--------|---------------|--------|
 | Statuts de verrouillage requis | Liste de codes de statut EPP séparés par des virgules qui doivent être présents sur le domaine (par exemple `clientTransferProhibited`, `clientUpdateProhibited`, `clientDeleteProhibited`). Au moins un code doit être fourni. | `clientTransferProhibited` |
 
-## Dans happyDomain
+## Dans HappyDomain
 
 Activez ce vérificateur depuis la vue **Vérifications** du domaine ; consultez {{< relref "/pages/checks" >}} pour savoir comment configurer et planifier les vérifications. Le nom de domaine est renseigné automatiquement.
 

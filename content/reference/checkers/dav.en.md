@@ -43,6 +43,6 @@ Both checkers accept the same options.
 | Domain name | The domain to probe (auto-filled from the service scope). | *(auto)* |
 | Timeout (seconds) | Per-request HTTP timeout. | `10` |
 
-## In happyDomain
+## In HappyDomain
 
 Enable the CalDAV or CardDAV checker from the **Checks** tab of a CalDAV or CardDAV service. The domain name is filled in automatically; add credentials only if you want the authenticated collection and REPORT checks to run. See {{< relref "/pages/checks" >}} for the full workflow, and {{< relref "/reference/checkers/tls" >}} for the certificate posture of the same endpoints.

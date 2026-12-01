@@ -5,7 +5,7 @@ weight: 2300
 description: "Recevoir des alertes lorsque vos contrôles de supervision changent d'état, et configurer où et quand ces alertes sont délivrées"
 ---
 
-happyDomain peut vous prévenir lorsque quelque chose change sur vos domaines. Les notifications reposent sur le système de [supervision et contrôles]({{% relref "checks" %}}) : chaque fois qu'un contrôle change de statut (par exemple de **OK** à **Avertissement**, ou un retour à **OK** après un problème), happyDomain peut envoyer une alerte vers les canaux que vous avez configurés.
+HappyDomain peut vous prévenir lorsque quelque chose change sur vos domaines. Les notifications reposent sur le système de [supervision et contrôles]({{% relref "checks" %}}) : chaque fois qu'un contrôle change de statut (par exemple de **OK** à **Avertissement**, ou un retour à **OK** après un problème), HappyDomain peut envoyer une alerte vers les canaux que vous avez configurés.
 
 Vous gérez les notifications depuis la page **Notifications** des paramètres de votre compte. Elle s'organise en trois onglets : **Canaux**, **Préférences** et **Historique**.
 
@@ -14,7 +14,7 @@ Vous gérez les notifications depuis la page **Notifications** des paramètres d
 
 ## Ce qui déclenche une notification
 
-Les notifications sont liées à vos contrôles. happyDomain surveille le statut rapporté par chaque contrôle et envoie une notification lorsque :
+Les notifications sont liées à vos contrôles. HappyDomain surveille le statut rapporté par chaque contrôle et envoie une notification lorsque :
 
 - un contrôle **se dégrade** jusqu'à (ou au-delà d') une gravité qui vous importe, par exemple en atteignant **Avertissement**, **Critique** ou **Erreur** ;
 - un contrôle **se rétablit**, en revenant à un état sain, si vous avez demandé à être prévenu des rétablissements.
@@ -28,7 +28,7 @@ Un **canal** est une destination vers laquelle les notifications sont envoyées.
 
 Pour en ajouter un, cliquez sur **Ajouter**, choisissez un **Type**, donnez-lui un **Nom** (afin de le reconnaître par la suite) et renseignez les champs propres à ce type. Un canal peut être **activé** ou désactivé à l'aide d'un interrupteur, sans avoir à le supprimer.
 
-happyDomain propose les types de canaux suivants d'origine :
+HappyDomain propose les types de canaux suivants d'origine :
 
 ### E-mail
 
@@ -38,11 +38,11 @@ Envoie les notifications à une adresse e-mail.
 
 ### Webhook
 
-Envoie une requête HTTP vers une URL de votre choix, ce qui est utile pour intégrer happyDomain à des outils de discussion, des plateformes d'automatisation ou vos propres services.
+Envoie une requête HTTP vers une URL de votre choix, ce qui est utile pour intégrer HappyDomain à des outils de discussion, des plateformes d'automatisation ou vos propres services.
 
 - **URL du webhook** (obligatoire) : le point d'accès qui recevra la notification.
 - **En-têtes du webhook** : des en-têtes HTTP personnalisés facultatifs (paires nom/valeur) à ajouter à la requête, par exemple un en-tête d'autorisation.
-- **Secret du webhook** : un secret facultatif servant à signer la requête, afin que le destinataire puisse vérifier qu'elle provient bien de happyDomain.
+- **Secret du webhook** : un secret facultatif servant à signer la requête, afin que le destinataire puisse vérifier qu'elle provient bien de HappyDomain.
 
 ### UnifiedPush
 
@@ -51,7 +51,7 @@ Délivre des notifications push sur vos appareils via un distributeur [UnifiedPu
 - **Point d'accès UnifiedPush** (obligatoire) : l'URL du point d'accès fournie par votre application UnifiedPush.
 
 {{% callout style="info" title="Autres types de canaux" icon="circle-info" %}}
-La liste des types disponibles dépend de ce que l'administrateur de l'instance a activé. Pour les types pour lesquels happyDomain ne propose pas de formulaire dédié, l'éditeur bascule sur un champ de configuration JSON brut.
+La liste des types disponibles dépend de ce que l'administrateur de l'instance a activé. Pour les types pour lesquels HappyDomain ne propose pas de formulaire dédié, l'éditeur bascule sur un champ de configuration JSON brut.
 {{% /callout %}}
 
 ### Tester un canal
@@ -104,7 +104,7 @@ Une configuration courante consiste en une unique préférence **Globale**, poin
 
 ## Historique
 
-L'onglet **Historique** liste les notifications que happyDomain a tenté d'envoyer. Pour chaque entrée, vous pouvez voir :
+L'onglet **Historique** liste les notifications que HappyDomain a tenté d'envoyer. Pour chaque entrée, vous pouvez voir :
 
 - la cible concernée ;
 - la transition de statut (ancien statut → nouveau statut) ;

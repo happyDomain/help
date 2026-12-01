@@ -39,6 +39,6 @@ The probe also covers TCP reachability of A/AAAA targets, stream feature parsing
 | Mode | Which side to probe: `c2s` (client-to-server), `s2s` (server-to-server), or `both`. | `both` |
 | Per-endpoint timeout (seconds) | Time budget for each probed endpoint. | 10 |
 
-## In happyDomain
+## In HappyDomain
 
 Enable this checker from the **Checks** tab of an XMPP service; see {{< relref "/pages/checks" >}} for how to configure and schedule checks. The domain is filled in automatically from the service. For the certificate side of the same endpoints, pair it with the {{< relref "/reference/checkers/tls" >}} checker.

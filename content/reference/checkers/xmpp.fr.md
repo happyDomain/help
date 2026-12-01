@@ -39,6 +39,6 @@ La sonde couvre aussi l'accessibilité TCP des cibles A/AAAA, l'analyse des fonc
 | Mode | Côté à sonder : `c2s` (client vers serveur), `s2s` (serveur vers serveur) ou `both` (les deux). | `both` |
 | Délai par point d'accès (secondes) | Budget de temps alloué à chaque point d'accès sondé. | 10 |
 
-## Dans happyDomain
+## Dans HappyDomain
 
 Activez ce vérificateur depuis l'onglet **Vérifications** d'un service XMPP ; consultez {{< relref "/pages/checks" >}} pour savoir comment configurer et planifier les vérifications. Le domaine est renseigné automatiquement depuis le service. Pour le volet certificat de ces mêmes points d'accès, associez-le au vérificateur {{< relref "/reference/checkers/tls" >}}.

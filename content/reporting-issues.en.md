@@ -7,12 +7,12 @@ weight: 30
 
 **Tell us in one sentence, that's enough.** We'll come back to you if we need more.
 
-Given the diversity of DNS configurations and providers, we can't test every possible setup: your reports are how happyDomain gets better for everyone.
+Given the diversity of DNS configurations and providers, we can't test every possible setup: your reports are how HappyDomain gets better for everyone.
 Don't spend an evening investigating before writing to us, and don't worry about reporting something that turns out not to be a bug: we'd much rather read a report that's too short than never hear about the problem.
 
 Where to report:
 
-- from happyDomain itself: **Report a problem**, in the user menu, or directly on an unexpected error message, where the failing error travels with your report. happyDomain fills in the technical details for you, you just describe what you were doing;
+- from HappyDomain itself: **Report a problem**, in the user menu, or directly on an unexpected error message, where the failing error travels with your report. HappyDomain fills in the technical details for you, you just describe what you were doing;
 - directly on the forge you prefer, we read them all: [GitHub](https://github.com/happyDomain/happydomain/issues), [GitLab](https://gitlab.com/happyDomain/happydomain/-/issues), [Framagit](https://framagit.org/happyDomain/happydomain/-/issues) or [Codeberg](https://codeberg.org/happyDomain/happyDomain/issues);
 - by email at [contact@happydomain.org](mailto:contact@happydomain.org), if you have no account on a forge (the **Report a problem** dialog can prepare that email for you);
 - on the [Matrix channel](https://matrix.to/#/#happyDNS:matrix.org), if you'd rather just talk about it;
@@ -21,7 +21,7 @@ Where to report:
 
 ## The *Report a problem* button
 
-happyDomain records the errors it runs into as you use it.
+HappyDomain records the errors it runs into as you use it.
 When you open **Report a problem**, it prepares a report containing your version, your browser and those errors, then opens a pre-filled issue on the forge of your choice, or copies everything to your clipboard if you'd rather paste it somewhere else.
 
 You can read and edit those details before sending them: they contain no password, no API key and no domain name.
@@ -31,9 +31,9 @@ You can read and edit those details before sending them: they contain no passwor
 
 Everything below is optional, and we'll ask for it only if the report needs it.
 
-### happyDomain's logs
+### HappyDomain's logs
 
-Many bugs leave a trace on the server side, and an error such as `NetworkError` in your browser is often a crash in happyDomain.
+Many bugs leave a trace on the server side, and an error such as `NetworkError` in your browser is often a crash in HappyDomain.
 The full text of such a crash tells us exactly which line broke.
 
 With Docker Compose, from the directory holding your `docker-compose.yml`:

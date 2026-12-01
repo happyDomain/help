@@ -41,7 +41,7 @@ DANE n'est digne de confiance que si les enregistrements TLSA proviennent d'une 
 
 Le domaine, le sous-domaine et le service TLSAs sont renseignés automatiquement.
 
-## Dans happyDomain
+## Dans HappyDomain
 
 Ajoutez le service TLSA au sous-domaine, puis activez ce vérificateur depuis l'onglet **Vérifications** de ce service. Consultez {{< relref "/pages/checks" >}} pour configurer et planifier les vérifications. Le vérificateur publie ses points d'accès pour que `checker-tls` les sonde : laissez donc passer un cycle de sonde avant l'apparition du premier résultat de correspondance.
 

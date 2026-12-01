@@ -4,11 +4,11 @@ title: Configuration
 weight: 20
 ---
 
-happyDomain respecte la méthodologie [*12 factor*](https://12factor.net/) et permet notamment d'agir sur la configuration de l'application de plusieurs manières.
+HappyDomain respecte la méthodologie [*12 factor*](https://12factor.net/) et permet notamment d'agir sur la configuration de l'application de plusieurs manières.
 
-## Par quels moyens configurer happyDomain ?
+## Par quels moyens configurer HappyDomain ?
 
-Il est possible de configurer happyDomain de trois manières différentes : fichier de configuration, environnement, ligne de commande. Toutes les options sont disponibles pour chacun de ces mécanismes.
+Il est possible de configurer HappyDomain de trois manières différentes : fichier de configuration, environnement, ligne de commande. Toutes les options sont disponibles pour chacun de ces mécanismes.
 
 La précédence, lorsqu'une option est définie par plusieurs mécanismes simultanément, est qu'une option présente dans un fichier de configuration sera écrasé par l'environnement, qui sera écrasée par une option passée sur la ligne de commande.
 
@@ -41,7 +41,7 @@ leveldb-path=/var/lib/happydomain/db/
 
 ### Configuration par l'environnement
 
-Au lancement d'happyDomain, toutes les variables commençant par `HAPPYDOMAIN_` sont analysées à la recherche d'options de configuration valides.
+Au lancement d'HappyDomain, toutes les variables commençant par `HAPPYDOMAIN_` sont analysées à la recherche d'options de configuration valides.
 
 Vous pouvez réaliser la même chose que dans l'exemple précédent, avec les variables d'environnement suivantes :
 
@@ -79,7 +79,7 @@ Voici la liste des principales options :
 ### Paramètres généraux
 
 `bind`
-: Interface (ip, port) à utiliser pour exposer le service happyDomain.
+: Interface (ip, port) à utiliser pour exposer le service HappyDomain.
 
 `admin-bind`
 : Interface (ip, port ou socket) à utiliser pour exposer l'API d'administration.
@@ -132,7 +132,7 @@ Nous employons [`go-mail`](https://github.com/go-mail/mail) comme bibliothèque 
 `mail-from`
 : Définit le nom et l'adresse de l'expéditeur des mails envoyés par le service. Accepte soit une adresse seule (`info@domain.com`), soit un nom d'affichage suivi de l'adresse entre chevrons (`Domain <info@domain.com>`). Par exemple, en ligne de commande : `-mail-from "Domain <info@domain.com>"` ; via l'environnement : `HAPPYDOMAIN_MAIL_FROM="Domain <info@domain.com>"`.
 
-Notez que sans les options `mail-smtp-*`, happyDomain utilisera le binaire `sendmail` pour envoyer les mails. Cela peut être couplé aux paquets `msmtp` ou `ssmtp` par exemple, pour définir les paramètres pour tout le système.
+Notez que sans les options `mail-smtp-*`, HappyDomain utilisera le binaire `sendmail` pour envoyer les mails. Cela peut être couplé aux paquets `msmtp` ou `ssmtp` par exemple, pour définir les paramètres pour tout le système.
 
 `mail-smtp-host`
 : IP ou nom d'hôte du serveur SMTP à utiliser.

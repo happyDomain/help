@@ -31,7 +31,7 @@ This checker does not decide whether an external domain is dangerously close to 
 
 This checker has no user-tunable options. The list of external targets is supplied automatically from the zone's discovered references.
 
-## In happyDomain
+## In HappyDomain
 
 Enable this checker from the zone's **Checks** view; see {{< relref "/pages/checks" >}} for how to configure and schedule checks. The discovery of external targets is automatic.
 

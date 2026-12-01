@@ -39,6 +39,6 @@ The checker performs, in order: the NAPTR lookup (`SIP+D2U`, `SIP+D2T`, `SIPS+D2
 | Probe `_sip._tcp` | Whether to probe the TCP transport. | `true` |
 | Probe `_sips._tcp` (TLS) | Whether to probe the TLS transport. | `true` |
 
-## In happyDomain
+## In HappyDomain
 
 Enable the SIP checker from the **Checks** tab of a SIP service. The domain is filled in automatically. See {{< relref "/pages/checks" >}} for the full workflow, and {{< relref "/reference/checkers/tls" >}} for the certificate posture of the `_sips._tcp` endpoints.

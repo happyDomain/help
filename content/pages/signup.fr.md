@@ -2,13 +2,13 @@
 date: 2026-06-10T12:00:00+02:00
 title: Créer un compte
 weight: 100
-description: "Inscrivez-vous sur happyDomain et validez votre adresse e-mail"
+description: "Inscrivez-vous sur HappyDomain et validez votre adresse e-mail"
 ---
 
-Avant de pouvoir gérer vos domaines, il vous faut un compte happyDomain. Sa création prend moins de deux minutes et ne demande qu'une adresse e-mail et un mot de passe.
+Avant de pouvoir gérer vos domaines, il vous faut un compte HappyDomain. Sa création prend moins de deux minutes et ne demande qu'une adresse e-mail et un mot de passe.
 
 {{% callout style="info" title="Où se trouve ce compte ?" icon="server" %}}
-Le compte que vous créez ici est stocké dans la base de données de **cette** instance happyDomain, quel que soit le serveur sur lequel vous vous trouvez. Rien n'est envoyé vers happydomain.org, sauf si l'adresse affichée dans votre navigateur est `app.happydomain.org` elle-même, l'instance hébergée par le projet. Les instances auto-hébergées sont entièrement indépendantes : l'administrateur qui fait tourner le serveur contrôle sa base de données et décide si l'inscription et la validation par e-mail sont même activées.
+Le compte que vous créez ici est stocké dans la base de données de **cette** instance HappyDomain, quel que soit le serveur sur lequel vous vous trouvez. Rien n'est envoyé vers happydomain.org, sauf si l'adresse affichée dans votre navigateur est `app.happydomain.org` elle-même, l'instance hébergée par le projet. Les instances auto-hébergées sont entièrement indépendantes : l'administrateur qui fait tourner le serveur contrôle sa base de données et décide si l'inscription et la validation par e-mail sont même activées.
 {{% /callout %}}
 
 ## Remplir le formulaire d'inscription
@@ -41,7 +41,7 @@ Sur la plupart des serveurs, un e-mail est envoyé à l'adresse indiquée juste 
 Si vous n'avez pas reçu le message (vérifiez d'abord votre dossier de courrier indésirable), vous pouvez en demander un nouveau depuis la page de validation : saisissez à nouveau votre adresse, puis cliquez sur « Renvoyer ».
 
 {{% callout style="info" title="Serveurs sans e-mail" icon="circle-info" %}}
-Certaines instances happyDomain fonctionnent sans service de messagerie. Sur ces serveurs, aucun message de validation n'est envoyé : votre compte est utilisable immédiatement et vous pouvez [vous connecter]({{% relref "login" %}}) sans attendre.
+Certaines instances HappyDomain fonctionnent sans service de messagerie. Sur ces serveurs, aucun message de validation n'est envoyé : votre compte est utilisable immédiatement et vous pouvez [vous connecter]({{% relref "login" %}}) sans attendre.
 {{% /callout %}}
 
 Une fois votre adresse validée, vous êtes redirigé vers la [page de connexion]({{% relref "login" %}}) où vous pourrez vous identifier avec vos nouveaux identifiants.

@@ -39,7 +39,7 @@ Les bascules STARTTLS sont prises en charge pour SMTP/submission, IMAP, POP3 et 
 
 La liste des entrées de découverte est remplie automatiquement à partir de ce que les autres vérificateurs publient et n'est pas modifiable par l'utilisateur.
 
-## Dans happyDomain
+## Dans HappyDomain
 
 Le vérificateur TLS est une vérification de niveau domaine : activez-le depuis la vue des vérifications du domaine. Comme il travaille sur des points de terminaison découverts par d'autres vérificateurs, il s'associe naturellement aux vérificateurs de service qui publient des points de terminaison TLS, comme {{< relref "/reference/checkers/smtp" >}}.
 

@@ -6,13 +6,13 @@ description: "Run DNSViz against a domain and walk the whole DNSSEC chain from t
 weight: 340
 ---
 
-The **DNSViz** checker (named *DNSSEC (DNSViz)* in happyDomain) assesses a domain's DNSSEC validation chain by driving [DNSViz](https://github.com/dnsviz/dnsviz). It analyses the queried name **and every ancestor up to the root**, so a recursive DNSSEC failure can be located at the exact level, and the exact record, where it broke.
+The **DNSViz** checker (named *DNSSEC (DNSViz)* in HappyDomain) assesses a domain's DNSSEC validation chain by driving [DNSViz](https://github.com/dnsviz/dnsviz). It analyses the queried name **and every ancestor up to the root**, so a recursive DNSSEC failure can be located at the exact level, and the exact record, where it broke.
 
 This checker is **domain-level**: it concerns the domain and its delegation chain rather than a single service.
 
 ## How it works
 
-DNSViz is run externally (a Python tool packaged alongside the checker), and happyDomain delegates collection to that endpoint. For each run it effectively performs:
+DNSViz is run externally (a Python tool packaged alongside the checker), and HappyDomain delegates collection to that endpoint. For each run it effectively performs:
 
 ```
 dnsviz probe -A . <ancestors…> <domain> | dnsviz grok -t <root-trust-anchor>
@@ -47,7 +47,7 @@ Statuses map as follows: `SECURE` → OK; `BOGUS` → Critical; `INDETERMINATE` 
 
 The DNSViz runtime itself requires `dnsviz` on the host's `PATH` and a BIND-format root DNSKEY trust anchor file (auto-detected from the system's `dnssec-root` / `dns-root-data` package, or pointed at explicitly). The packaged container image bundles these so the trust anchor is in place out of the box.
 
-## In happyDomain
+## In HappyDomain
 
 Enable this checker for the domain from the **Checks** view. See {{< relref "/pages/checks" >}} for scheduling and reading checks.
 

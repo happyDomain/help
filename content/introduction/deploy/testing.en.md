@@ -4,16 +4,16 @@ title: Testing or local single-user environment
 weight: 10
 ---
 
-Follow this installation guide if you want to use happyDomain directly on your machine, as simply as possible, without user management.
+Follow this installation guide if you want to use HappyDomain directly on your machine, as simply as possible, without user management.
 
-This is a simple configuration, suitable for evaluating happyDomain or for using it without authentication on your own machine, or with authentication provided by a reverse proxy.
+This is a simple configuration, suitable for evaluating HappyDomain or for using it without authentication on your own machine, or with authentication provided by a reverse proxy.
 
 You can deploy it using Docker or by downloading one of the available executables. Both methods are described below.
 
 
 ## Via Docker/podman
 
-If you are familiar with Docker (or `podman`), you can have happyDomain up and running in seconds with the following command:
+If you are familiar with Docker (or `podman`), you can have HappyDomain up and running in seconds with the following command:
 
 ```
 docker container run -e HAPPYDOMAIN_NO_AUTH=1 -p 8081:8081 happydomain/happydomain
@@ -26,7 +26,7 @@ docker volume create happydns_data
 docker container run -v happydns_data:/data -e HAPPYDOMAIN_NO_AUTH=1 -p 8081:8081 happydomain/happydomain
 ```
 
-Whatever your choice, go to <http://localhost:8081> to start using happyDomain.
+Whatever your choice, go to <http://localhost:8081> to start using HappyDomain.
 
 
 ## Via the executable
@@ -38,17 +38,17 @@ Whatever your choice, go to <http://localhost:8081> to start using happyDomain.
 
 1. Run the binary: `HAPPYDOMAIN_NO_AUTH=1 ./happydomain-OS-ARCH`.
 
-1. Go to <http://localhost:8081/> to start using happyDomain.
+1. Go to <http://localhost:8081/> to start using HappyDomain.
 
 
 ## What do these options do?
 
-The `HAPPYDOMAIN_NO_AUTH=1` option is a parameter that tells happyDomain not to require authentication: domains are shared among all incoming connections. In practice, this automatically creates a default user and disables all login, account registration, and related features.
+The `HAPPYDOMAIN_NO_AUTH=1` option is a parameter that tells HappyDomain not to require authentication: domains are shared among all incoming connections. In practice, this automatically creates a default user and disables all login, account registration, and related features.
 
 
 ## Can I expose it on the Internet like this?
 
-No! It is essential that you do not expose your happyDomain instance on the Internet without authentication.
+No! It is essential that you do not expose your HappyDomain instance on the Internet without authentication.
 Without it, all its content would be accessible to anyone, and they could take control of your domain(s).
 
 Always use a reverse proxy such as nginx, Apache, HAproxy, Traefik, ... adding a filtering or basic authentication step.

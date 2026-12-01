@@ -37,6 +37,6 @@ Ce vérificateur n'a aucune option réglable par l'utilisateur. Ses deux entrée
 | Domaine | Le domaine vérifié (renseigné automatiquement, requis). |
 | Service | Le corps du service de politique CAA (renseigné automatiquement). |
 
-## Dans happyDomain
+## Dans HappyDomain
 
 Ajoutez le service de politique CAA au sous-domaine concerné (généralement l'apex), puis activez ce vérificateur depuis l'onglet **Vérifications** de ce service. Consultez {{< relref "/pages/checks" >}} pour configurer et planifier les vérifications. Pour que la comparaison produise un verdict, un vérificateur de sonde TLS comme {{< relref "/reference/checkers/dane" >}} (ou le `checker-tls` autonome) doit avoir observé des certificats sur la cible.

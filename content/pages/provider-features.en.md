@@ -10,7 +10,7 @@ Not every DNS provider supports the same set of capabilities. Some can list the 
 
 ## Reading the feature matrix
 
-The page lists every provider happyDomain integrates with, one per row, with its logo and name. Each column corresponds to a capability, and the cell shows whether that provider supports it:
+The page lists every provider HappyDomain integrates with, one per row, with its logo and name. Each column corresponds to a capability, and the cell shows whether that provider supports it:
 
 - a green check mark means the capability **is supported**;
 - a red cross means it **is not supported**.
@@ -35,11 +35,11 @@ The matrix compares the following capabilities:
 | **TLSA** | Support for `TLSA` records, used by DANE to bind a certificate to a name. |
 
 {{% callout style="info" title="Why this matters" icon="circle-info" %}}
-When you add a [service]({{% relref "services" %}}) to a subdomain, happyDomain only offers the service types your provider can actually publish. If a service you expect is greyed out, the feature matrix is the place to confirm whether the underlying record type is supported by that provider.
+When you add a [service]({{% relref "services" %}}) to a subdomain, HappyDomain only offers the service types your provider can actually publish. If a service you expect is greyed out, the feature matrix is the place to confirm whether the underlying record type is supported by that provider.
 {{% /callout %}}
 
 ## Choosing a provider
 
 If you are still deciding where to host your DNS, use this page to make sure the provider you have in mind covers the record types you need. A provider that supports the **Common types** is enough for most websites and email setups; the specialised columns matter only if you rely on the corresponding features (DANE, reverse DNS, SSH fingerprints, and so on).
 
-Once you have picked a provider, head over to [add it]({{% relref "provider-new-choice" %}}) to happyDomain.
+Once you have picked a provider, head over to [add it]({{% relref "provider-new-choice" %}}) to HappyDomain.

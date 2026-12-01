@@ -10,7 +10,7 @@ weight: 600
 Vous accédez à cet écran soit :
 
 - lorsque vous souhaitez ajouter un hébergeur, après avoir sélectionné le fournisseur,
-- lorsque vous souhaitez modifier les paramètres de connexion entre happyDomain et un hébergeur, par exemple sur la [page d'accueil]({{% relref "domains#modifier-ou-supprimer-un-hébergeur" %}}).
+- lorsque vous souhaitez modifier les paramètres de connexion entre HappyDomain et un hébergeur, par exemple sur la [page d'accueil]({{% relref "domains#modifier-ou-supprimer-un-hébergeur" %}}).
 
 ## Nom de la connexion
 
@@ -20,5 +20,5 @@ Ce nom servira uniquement pour vous permettre d'identifier facilement l'héberge
 
 ## Autres champs
 
-Chaque hébergeur a besoin d'informations différentes pour établir une connexion avec happyDomain.
+Chaque hébergeur a besoin d'informations différentes pour établir une connexion avec HappyDomain.
 Suivez les instructions sur chaque écran.

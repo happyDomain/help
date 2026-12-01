@@ -4,10 +4,10 @@ title: Using Docker
 weight: 15
 ---
 
-happyDomain is sponsored by Docker.
+HappyDomain is sponsored by Docker.
 You'll find the official container image on [the Docker Hub](https://hub.docker.com/r/happydomain/happydomain/).
 
-The image runs happyDomain as a single process with a LevelDB database stored on disk: no extra database to configure. **Every checker shipped with happyDomain is built into the binary**, so a single container is already a complete, fully featured happyDomain.
+The image runs HappyDomain as a single process with a LevelDB database stored on disk: no extra database to configure. **Every checker shipped with HappyDomain is built into the binary**, so a single container is already a complete, fully featured HappyDomain.
 
 
 ## Supported tags and architectures
@@ -56,9 +56,9 @@ docker run \
 
 This is the setup we recommend for **almost every deployment**, from a personal
 instance to a company-wide one. It is the same file you'll find at the root of
-[the happyDomain repository](https://github.com/happyDomain/happydomain/blob/master/docker-compose.yml).
+[the HappyDomain repository](https://github.com/happyDomain/happydomain/blob/master/docker-compose.yml).
 
-Beside happyDomain itself, it runs the few third-party backends that some
+Beside HappyDomain itself, it runs the few third-party backends that some
 checkers need to reach (DNSViz, Zonemaster and the Matrix federation tester),
 plus a local recursive resolver so that DNS lookups don't depend on your
 hosting provider's resolver.
@@ -154,8 +154,8 @@ networks:
         - subnet: ${HAPPYDOMAIN_SUBNET:-172.28.0.0/24}
 ```
 
-With this stack, **all the checkers shipped with happyDomain are available**:
-they run inside the happyDomain process, and the three services above only
+With this stack, **all the checkers shipped with HappyDomain are available**:
+they run inside the HappyDomain process, and the three services above only
 provide the external analysis engines two or three of them rely on.
 
 
@@ -164,25 +164,25 @@ provide the external analysis engines two or three of them rely on.
 There are two separate questions here, and mixing them up is a common source of
 confusion.
 
-**First, how does happyDomain know a checker exists?** Only two answers:
+**First, how does HappyDomain know a checker exists?** Only two answers:
 
-- **built-in**: the checker is compiled into the happyDomain binary. Every
+- **built-in**: the checker is compiled into the HappyDomain binary. Every
   checker we ship is available this way, and it's what you get with the
   deployments above;
 - **plugin**: a shared library (`.so`) dropped into a directory passed with
   `-plugins-directory`, loaded at start-up. This is the only way to add a
-  checker that is *not* part of happyDomain (one you wrote for your own needs,
+  checker that is *not* part of HappyDomain (one you wrote for your own needs,
   or one from a third party), without patching and rebuilding the server. It
   requires a **`-cgo` image tag**: the default image is a static build with no
   plugin support (see [Plugins]({{% relref "/reference/plugins" %}})).
 
 **Then, where does the work actually run?** A registered checker runs inside the
-happyDomain process by default. If you set
+HappyDomain process by default. If you set
 `HAPPYDOMAIN_CHECKER_<ID>_ENDPOINT`, it instead delegates the collection to a
 **standalone container** exposing that checker over HTTP.
 
 The important consequence: a checker container is *not* a way to add a checker.
-The `endpoint` setting only exists for checkers happyDomain already knows about,
+The `endpoint` setting only exists for checkers HappyDomain already knows about,
 so a home-made checker must first be loaded as a plugin, and only then may you
 point it at a container.
 
@@ -193,7 +193,7 @@ costs you a lot more RAM, more moving parts and a much less pleasant debugging
 experience when one of them misbehaves.
 
 Unless you're operating at a scale where that trade-off pays off, or you need a
-checker that isn't shipped with happyDomain, stay with the compose file above.
+checker that isn't shipped with HappyDomain, stay with the compose file above.
 If you do need it, see
 [Running checkers as separate containers]({{% relref "checkers-containers" %}}).
 
@@ -204,7 +204,7 @@ If you do need it, see
 the images is not always enough: a new version may come with a new service (a
 checker that needs its own backend, for instance) or new settings to declare.
 Compare your file with the one in
-[the happyDomain repository](https://github.com/happyDomain/happydomain/blob/master/docker-compose.yml),
+[the HappyDomain repository](https://github.com/happyDomain/happydomain/blob/master/docker-compose.yml),
 and port the changes that concern you into your own copy:
 
 ```
@@ -243,7 +243,7 @@ docker rm -f my_container
 
 ## Admin interface
 
-happyDomain exposes administration commands through a Unix socket. The
+HappyDomain exposes administration commands through a Unix socket. The
 container includes the `hadmin` wrapper:
 
 ```

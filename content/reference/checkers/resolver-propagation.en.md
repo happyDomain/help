@@ -24,7 +24,7 @@ This checker is **service-level**: it targets an *Origin* or *NS-only Origin* se
 | `resolver_propagation.servfail` | RRsets for which any resolver returns `SERVFAIL` (usually DNSSEC or reachability failure). | Critical |
 | `resolver_propagation.regional_split` | Regions where every resolver agrees on an answer that differs from the global consensus. | Warning |
 | `resolver_propagation.serial_drift` | Disagreement on the `SOA` serial across unfiltered resolvers. | Warning |
-| `resolver_propagation.stale_cache` | Resolvers still serving an `SOA` serial below the one saved by happyDomain. | Info |
+| `resolver_propagation.stale_cache` | Resolvers still serving an `SOA` serial below the one saved by HappyDomain. | Info |
 | `resolver_propagation.dnssec` | Validating resolvers successfully validate the zone's DNSSEC chain. | Critical |
 
 ## Options
@@ -40,6 +40,6 @@ This checker is **service-level**: it targets an *Origin* or *NS-only Origin* se
 | `latencyThresholdMs` | Resolvers averaging above this value emit an info finding. | `500` |
 | `runTimeoutSeconds` | Hard wall-clock budget for one propagation run. Slower resolvers report as unreachable. | `30` |
 
-## In happyDomain
+## In HappyDomain
 
 Enable the Resolver propagation checker from the **Checks** tab of an Origin service. See {{< relref "/pages/checks" >}} for the full workflow. This checker is the outward-facing counterpart to {{< relref "/reference/checkers/authoritative-consistency" >}}, which examines the authoritative servers directly; running both gives you the picture from the origin and from the resolvers that query it.

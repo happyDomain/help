@@ -15,12 +15,12 @@ When you open a domain, the screen is split in two parts:
 - On the left, a **sidebar** lists every subdomain of the zone. It also gives access to domain-wide actions (history, audit log, checks, WHOIS, import/export, etc.).
 - On the right, the **Zone Viewer** displays the content of the zone, one block per subdomain.
 
-![The happyDomain zone editor, with the subdomain sidebar and the zone viewer](happydomain-abstract-zone-records.webp)
+![The HappyDomain zone editor, with the subdomain sidebar and the zone viewer](happydomain-abstract-zone-records.webp)
 
 At the very top of the sidebar you will find the **Add a subdomain** button and a gear menu grouping the other actions. The button used to send your changes to your provider (**Publish my changes**) is also reachable from here; see [this page]({{% relref "publish-changes" %}}) for details.
 
 {{% callout style="info" title="Nothing is sent automatically" icon="cloud" %}}
-Every change you make in the editor is kept locally in happyDomain. It is only transmitted to your hosting provider once you explicitly publish it.
+Every change you make in the editor is kept locally in HappyDomain. It is only transmitted to your hosting provider once you explicitly publish it.
 {{% /callout %}}
 
 ## Browsing the zone
@@ -37,7 +37,7 @@ Aliases pointing to a subdomain are shown next to its heading with a `+ N aliase
 
 ## Records and services
 
-happyDomain does not show you a raw list of DNS records by default. Instead, it groups related records into **services**, higher-level objects that are easier to reason about (a mail server, a website, a delegation, etc.). Each service expands into the actual records it generates.
+HappyDomain does not show you a raw list of DNS records by default. Instead, it groups related records into **services**, higher-level objects that are easier to reason about (a mail server, a website, a delegation, etc.). Each service expands into the actual records it generates.
 
 If you prefer to work directly with individual records, you can switch the zone view mode in your [account settings]({{% relref "settings" %}}). The editor then offers an **Add a record** button instead of **Add a service**.
 
@@ -45,7 +45,7 @@ If you prefer to work directly with individual records, you can switch the zone 
 
 1. Click **Add a subdomain** at the top of the sidebar.
 2. Enter the name of the subdomain to create (relative to your domain).
-3. happyDomain then proposes to add a first service on that subdomain right away.
+3. HappyDomain then proposes to add a first service on that subdomain right away.
 
 A subdomain only really exists once it carries at least one service, so the two steps are chained together.
 
@@ -78,7 +78,7 @@ From this panel you can also adjust the **default TTL** of the service, edit it,
 ## Editing a service
 
 1. Open the service details panel, then click **Edit this service**; or use the pencil button shown on simple services such as aliases.
-2. happyDomain opens the full editing form for the service.
+2. HappyDomain opens the full editing form for the service.
 3. Make your changes and save. The viewer refreshes to reflect them.
 
 ## Deleting a service

@@ -31,7 +31,7 @@ Ce vérificateur ne décide pas si un domaine externe est dangereusement proche 
 
 Ce vérificateur ne propose aucune option configurable. La liste des cibles externes est fournie automatiquement à partir des références découvertes dans la zone.
 
-## Dans happyDomain
+## Dans HappyDomain
 
 Activez ce vérificateur depuis la vue **Vérifications** de la zone ; consultez {{< relref "/pages/checks" >}} pour savoir comment configurer et planifier les vérifications. La découverte des cibles externes est automatique.
 

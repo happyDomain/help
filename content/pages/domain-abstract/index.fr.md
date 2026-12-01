@@ -14,12 +14,12 @@ Lorsque vous ouvrez un domaine, l'écran est divisé en deux parties :
 - À gauche, une **barre latérale** liste tous les sous-domaines de la zone. Elle donne aussi accès aux actions concernant l'ensemble du domaine (historique, journal d'audit, contrôles, WHOIS, import/export, etc.).
 - À droite, le **Visualiseur de zone** affiche le contenu de la zone, un bloc par sous-domaine.
 
-![L'éditeur de zone d'happyDomain, avec la barre latérale des sous-domaines et le visualiseur de zone](happydomain-abstract-zone-records.webp)
+![L'éditeur de zone d'HappyDomain, avec la barre latérale des sous-domaines et le visualiseur de zone](happydomain-abstract-zone-records.webp)
 
 Tout en haut de la barre latérale se trouvent le bouton **Ajouter un sous-domaine** et un menu en forme d'engrenage regroupant les autres actions. Le bouton servant à transmettre vos changements à votre hébergeur (« Diffuser mes changements ») est également accessible depuis cet écran ; voyez [cette page]({{% relref "publish-changes" %}}) pour les détails.
 
 {{% callout style="info" title="Rien n'est envoyé automatiquement" icon="cloud" %}}
-Chaque modification que vous faites dans l'éditeur est conservée localement dans happyDomain. Elle n'est transmise à votre hébergeur que lorsque vous la publiez explicitement.
+Chaque modification que vous faites dans l'éditeur est conservée localement dans HappyDomain. Elle n'est transmise à votre hébergeur que lorsque vous la publiez explicitement.
 {{% /callout %}}
 
 ## Parcourir la zone
@@ -36,7 +36,7 @@ Les alias pointant vers un sous-domaine apparaissent à côté de son titre, sou
 
 ## Enregistrements et services
 
-Par défaut, happyDomain ne vous présente pas une liste brute d'enregistrements DNS. Il regroupe au contraire les enregistrements liés en **services**, des objets de plus haut niveau plus simples à appréhender (un serveur de courrier, un site web, une délégation, etc.). Chaque service se déploie en montrant les enregistrements concrets qu'il génère.
+Par défaut, HappyDomain ne vous présente pas une liste brute d'enregistrements DNS. Il regroupe au contraire les enregistrements liés en **services**, des objets de plus haut niveau plus simples à appréhender (un serveur de courrier, un site web, une délégation, etc.). Chaque service se déploie en montrant les enregistrements concrets qu'il génère.
 
 Si vous préférez travailler directement avec les enregistrements individuels, vous pouvez changer le mode d'affichage de la zone dans [vos préférences]({{% relref "settings" %}}). L'éditeur propose alors un bouton **Ajouter un enregistrement** au lieu d'**Ajouter un service**.
 
@@ -44,7 +44,7 @@ Si vous préférez travailler directement avec les enregistrements individuels, 
 
 1. Cliquez sur **Ajouter un sous-domaine** en haut de la barre latérale.
 2. Saisissez le nom du sous-domaine à créer (relatif à votre domaine).
-3. happyDomain vous propose ensuite d'ajouter immédiatement un premier service sur ce sous-domaine.
+3. HappyDomain vous propose ensuite d'ajouter immédiatement un premier service sur ce sous-domaine.
 
 Un sous-domaine n'existe réellement qu'à partir du moment où il porte au moins un service : les deux étapes sont donc enchaînées.
 
@@ -77,7 +77,7 @@ Depuis ce panneau, vous pouvez aussi ajuster le **TTL par défaut** du service, 
 ## Modifier un service
 
 1. Ouvrez le panneau de détails du service, puis cliquez sur **Modifier ce service** ; ou utilisez le bouton crayon affiché sur les services simples comme les alias.
-2. happyDomain ouvre le formulaire d'édition complet du service.
+2. HappyDomain ouvre le formulaire d'édition complet du service.
 3. Effectuez vos changements et enregistrez. Le visualiseur se met à jour pour les refléter.
 
 ## Supprimer un service

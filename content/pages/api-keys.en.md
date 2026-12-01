@@ -3,10 +3,10 @@ date: 2026-06-10T12:00:00+02:00
 title: Sessions & API access
 author: nemunaire
 weight: 2200
-description: "Manage your active sessions and use authentication tokens to call the happyDomain REST API"
+description: "Manage your active sessions and use authentication tokens to call the HappyDomain REST API"
 ---
 
-happyDomain does not have a separate "API keys" feature. Instead, every way of accessing the platform, whether through the web interface or the REST API, relies on the same kind of **session token**. Managing your sessions therefore also means managing your API access.
+HappyDomain does not have a separate "API keys" feature. Instead, every way of accessing the platform, whether through the web interface or the REST API, relies on the same kind of **session token**. Managing your sessions therefore also means managing your API access.
 
 You manage your sessions from the security section of your account, under **Active Sessions**.
 
@@ -44,7 +44,7 @@ The token is passed in the HTTP `Authorization` header as a Bearer token. For ex
 curl -H "Authorization: Bearer YOUR_SECRET_TOKEN" https://your-happydomain-server/api/domains
 ```
 
-Replace `YOUR_SECRET_TOKEN` with the secret you copied, and the host with the address of your happyDomain instance. Any API endpoint is reached the same way, by sending this header with each request.
+Replace `YOUR_SECRET_TOKEN` with the secret you copied, and the host with the address of your HappyDomain instance. Any API endpoint is reached the same way, by sending this header with each request.
 
 ## Revoking a session
 

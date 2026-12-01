@@ -29,7 +29,7 @@ Comparison is tolerant of formatting: spaces, dashes and underscores are ignored
 |--------|---------|---------|
 | Required lock statuses | Comma-separated list of EPP status codes that must be present on the domain (for example `clientTransferProhibited`, `clientUpdateProhibited`, `clientDeleteProhibited`). At least one code must be supplied. | `clientTransferProhibited` |
 
-## In happyDomain
+## In HappyDomain
 
 Enable this checker from the domain's **Checks** view; see {{< relref "/pages/checks" >}} for how to configure and schedule checks. The domain name is filled in automatically.
 

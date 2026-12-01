@@ -5,7 +5,7 @@ weight: 1100
 description: "Naviguer et gérer les sous-domaines d'un domaine : la liste des sous-domaines, la vue en arbre et la création d'un nouveau sous-domaine"
 ---
 
-Un domaine est rarement plat : il se compose d'une racine (l'apex, noté `@`) et d'une hiérarchie de sous-domaines tels que `www`, `mail` ou `blog.staging`. happyDomain présente cette hiérarchie de façon claire et navigable, afin que vous puissiez retrouver et gérer rapidement chaque partie de votre zone.
+Un domaine est rarement plat : il se compose d'une racine (l'apex, noté `@`) et d'une hiérarchie de sous-domaines tels que `www`, `mail` ou `blog.staging`. HappyDomain présente cette hiérarchie de façon claire et navigable, afin que vous puissiez retrouver et gérer rapidement chaque partie de votre zone.
 
 ## La liste des sous-domaines
 
@@ -37,7 +37,7 @@ Une fenêtre s'ouvre et vous demande le nouveau sous-domaine à créer sous votr
 
 ![La fenêtre de création d'un sous-domaine](happydomain-modal-new-subdomain.webp)
 
-Le nom est validé au fur et à mesure de la saisie. Vous n'avez besoin de fournir que la partie située à gauche de votre nom de domaine ; happyDomain ajoute le domaine pour vous.
+Le nom est validé au fur et à mesure de la saisie. Vous n'avez besoin de fournir que la partie située à gauche de votre nom de domaine ; HappyDomain ajoute le domaine pour vous.
 
 {{% callout style="tip" title="Apex et chemins imbriqués" icon="sitemap" %}}
 Laissez le champ vide (ou utilisez `@`) pour viser la racine du domaine elle-même. Vous pouvez aussi créer plusieurs niveaux d'un coup en saisissant un chemin avec des points, comme `a.b.c` : les niveaux intermédiaires sont créés au besoin.
@@ -45,7 +45,7 @@ Laissez le champ vide (ou utilisez `@`) pour viser la racine du domaine elle-mê
 
 ### 2. Ajouter un premier service
 
-Créer un sous-domaine n'a de sens que s'il porte au moins un service : happyDomain enchaîne donc directement avec le sélecteur de services dès que vous confirmez le nom. Choisissez le type de service et remplissez son formulaire exactement comme décrit dans la page [Services]({{% relref "services" %}}).
+Créer un sous-domaine n'a de sens que s'il porte au moins un service : HappyDomain enchaîne donc directement avec le sélecteur de services dès que vous confirmez le nom. Choisissez le type de service et remplissez son formulaire exactement comme décrit dans la page [Services]({{% relref "services" %}}).
 
 Le nouveau sous-domaine apparaît alors dans la barre latérale et dans le panneau principal, avec le service que vous venez d'ajouter.
 
@@ -62,4 +62,4 @@ Créer un sous-domaine et son service ne contacte pas immédiatement votre hébe
 - configurer les [vérifications]({{% relref "checks" %}}) du domaine ;
 - effectuer une recherche WHOIS ;
 - afficher ou réimporter la zone, ou téléverser un fichier de zone ;
-- retirer le domaine de happyDomain.
+- retirer le domaine de HappyDomain.

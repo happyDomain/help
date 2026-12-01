@@ -34,7 +34,7 @@ Le vérificateur projette chaque module de test Zonemaster sur une règle de cat
 | `zonemaster.address` | Tests d'adresses (adresses IP des serveurs de noms, plages privées/réservées). |
 | `zonemaster.basic` | Tests de base/système (joignabilité initiale et prérequis fondamentaux). |
 
-Les sévérités Zonemaster sont projetées sur les statuts de happyDomain : CRITICAL et ERROR vers Critique ; WARNING vers Avertissement ; NOTICE, INFO et DEBUG vers Info. Chaque résumé retient le pire statut parmi les messages de sa catégorie. Lorsque Zonemaster ne renvoie aucun message pour une catégorie, la règle correspondante rapporte Inconnu (non testée).
+Les sévérités Zonemaster sont projetées sur les statuts de HappyDomain : CRITICAL et ERROR vers Critique ; WARNING vers Avertissement ; NOTICE, INFO et DEBUG vers Info. Chaque résumé retient le pire statut parmi les messages de sa catégorie. Lorsque Zonemaster ne renvoie aucun message pour une catégorie, la règle correspondante rapporte Inconnu (non testée).
 
 ## Options
 
@@ -45,7 +45,7 @@ Les sévérités Zonemaster sont projetées sur les statuts de happyDomain : CRI
 | Langue des résultats (`language`, par utilisateur) | Langue des messages renvoyés (`en`, `fr`, `de`, `es`, `sv`, `da`, `fi`, `nb`, `nl`, `pt`). | `en` |
 | URL de l'API Zonemaster (`zonemasterAPIURL`, admin) | Point d'accès JSON-RPC à interroger. | `https://zonemaster.net/api` |
 
-## Dans happyDomain
+## Dans HappyDomain
 
 Activez ce vérificateur pour le domaine depuis la vue **Vérifications**. Voir {{< relref "/pages/checks" >}} pour la planification et la lecture des vérifications.
 

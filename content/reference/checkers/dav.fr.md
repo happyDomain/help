@@ -43,6 +43,6 @@ Les deux vérificateurs acceptent les mêmes options.
 | Nom de domaine | Le domaine à sonder (renseigné automatiquement depuis la portée du service). | *(auto)* |
 | Délai d'attente (secondes) | Délai d'attente HTTP par requête. | `10` |
 
-## Dans happyDomain
+## Dans HappyDomain
 
 Activez le vérificateur CalDAV ou CardDAV depuis l'onglet **Vérifications** d'un service CalDAV ou CardDAV. Le nom de domaine est renseigné automatiquement ; ajoutez des identifiants uniquement si vous souhaitez exécuter les vérifications authentifiées des collections et de REPORT. Consultez {{< relref "/pages/checks" >}} pour le fonctionnement complet, et {{< relref "/reference/checkers/tls" >}} pour la posture des certificats de ces mêmes points d'accès.

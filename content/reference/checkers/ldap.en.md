@@ -46,6 +46,6 @@ The HTML report leads with the most common failures and includes server-specific
 | Bind password | Optional, secret. The password is not persisted in the observation payload and is never sent over cleartext. | *(empty)* |
 | Base DN (read test) | Optional. After a successful bind, a `baseObject` search on this DN confirms the account has read access. Falls back to an anonymous `baseObject` search when no bind DN is supplied. | *(empty)* |
 
-## In happyDomain
+## In HappyDomain
 
 Enable the LDAP checker from the **Checks** tab of an LDAP service. The domain is filled in automatically; supply a bind DN and password only if you want the authenticated bind and base-DN read tests to run. See {{< relref "/pages/checks" >}} for the full workflow, and {{< relref "/reference/checkers/tls" >}} for the certificate posture of the same endpoints.

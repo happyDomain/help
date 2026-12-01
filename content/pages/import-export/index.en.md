@@ -3,10 +3,10 @@ date: 2026-06-10T12:00:00+02:00
 title: "Importing and exporting a zone"
 author: nemunaire
 weight: 1600
-description: "Bring an existing zone file into happyDomain, or export your zone in standard BIND format"
+description: "Bring an existing zone file into HappyDomain, or export your zone in standard BIND format"
 ---
 
-happyDomain can exchange your zone with the rest of the DNS world using the standard zone file format (the well-known BIND format). You can **import** a zone file to populate your working copy, and **export** the current zone to read it, copy it, or keep it elsewhere.
+HappyDomain can exchange your zone with the rest of the DNS world using the standard zone file format (the well-known BIND format). You can **import** a zone file to populate your working copy, and **export** the current zone to read it, copy it, or keep it elsewhere.
 
 These actions are available from the gear menu at the top of the zone editor sidebar.
 
@@ -14,7 +14,7 @@ These actions are available from the gear menu at the top of the zone editor sid
 
 Before working with files, it is worth knowing that you can always pull the **current** zone back from your provider. In the gear menu, choose **Retrieve the current zone**.
 
-This contacts your hosting provider, reads the zone as it stands right now, and refreshes your working copy from it. Use it when the zone may have been changed outside happyDomain, or to start again from a clean state.
+This contacts your hosting provider, reads the zone as it stands right now, and refreshes your working copy from it. Use it when the zone may have been changed outside HappyDomain, or to start again from a clean state.
 
 {{% callout style="warning" title="This replaces unpublished edits" icon="triangle-exclamation" %}}
 Re-importing the live zone fetches the provider's version. Any local change you had not yet published may be superseded, so review your pending changes first (see {{% relref "publish-changes" %}}) if you want to keep them.
@@ -32,7 +32,7 @@ To load a zone from a standard zone file:
 
 ![The import zone dialog, with the "From text" and "From a zone file" tabs](happydomain-modal-import-zone.webp)
 
-happyDomain parses the zone file, recognises the records, and groups them back into services in your working copy. As with every other edit, the imported content stays local until you publish it.
+HappyDomain parses the zone file, recognises the records, and groups them back into services in your working copy. As with every other edit, the imported content stays local until you publish it.
 
 {{% callout style="info" title="Standard format" icon="circle-info" %}}
 The expected format is the standard textual zone file, the same one BIND and most DNS tools use. A line such as `@ 4269 IN SOA root ns 2042070136 ...` is a typical example of what you can paste.
@@ -43,7 +43,7 @@ The expected format is the standard textual zone file, the same one BIND and mos
 To obtain your zone as a standard zone file:
 
 1. Open the gear menu and choose **View my zone**.
-2. happyDomain renders the current zone in standard BIND format, with syntax highlighting.
+2. HappyDomain renders the current zone in standard BIND format, with syntax highlighting.
 3. Use the **Copy to clipboard** button to grab the whole file in one click.
 
 ![The zone displayed in standard BIND format, with syntax highlighting and a copy-to-clipboard button](happydomain-export-zone.webp)

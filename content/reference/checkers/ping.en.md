@@ -29,6 +29,6 @@ The **Ping (ICMP)** checker measures basic network reachability for the addresse
 | Critical packet loss threshold (%) (`criticalPacketLoss`) | Packet-loss ratio above which the check is critical. | 50 |
 | Number of pings to send (`count`) | ICMP echo requests sent per target. | 5 |
 
-## In happyDomain
+## In HappyDomain
 
 This is a service-level checker: configure it from the **Checks** tab of the *Server* service on the relevant subdomain. Its short default interval makes it well suited to lightweight, frequent reachability monitoring. For the general workflow of configuring and reading checks, see {{< relref "/pages/checks" >}}.

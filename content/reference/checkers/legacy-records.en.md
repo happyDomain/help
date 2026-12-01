@@ -30,6 +30,6 @@ The `SPF` *record type* (RFC 4408) was deprecated by RFC 7208 in favour of publi
 
 This checker has no user-tunable options. The domain name and zone content are filled in automatically.
 
-## In happyDomain
+## In HappyDomain
 
 Enable this checker on the domain from the {{< relref "/pages/checks" >}} view; it runs over the whole zone in a single pass and needs no configuration. Use its findings as a clean-up checklist: each card tells you which record type to remove and what, if anything, to publish instead.

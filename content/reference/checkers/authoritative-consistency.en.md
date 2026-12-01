@@ -28,7 +28,7 @@ Each rule emits a finding code. Several severities depend on the options below.
 | `authoritative_consistency_edns_unsupported` | Warning | A name server drops or mishandles EDNS0 queries (RFC 6891). |
 | `authoritative_consistency_slow_ns` | Info | A name server's response time exceeded `latencyThresholdMs`. |
 | `authoritative_consistency_serial_drift` | Warning | Authoritative servers disagree on the `SOA` serial (zone not fully propagated). |
-| `authoritative_consistency_serial_stale_vs_saved` | Warning | The serial saved in happyDomain is newer than what the servers publish (likely un-pushed change). |
+| `authoritative_consistency_serial_stale_vs_saved` | Warning | The serial saved in HappyDomain is newer than what the servers publish (likely un-pushed change). |
 | `authoritative_consistency_serial_ahead_of_saved` | Info | The servers publish a serial newer than the saved one (out-of-band change). |
 | `authoritative_consistency_soa_fields_drift` | Warning | Servers disagree on `SOA` fields (MNAME, RNAME, refresh, retry, expire, minimum). |
 | `authoritative_consistency_ns_rrset_drift` | Warning | Servers disagree on the `NS` RRset they publish at the apex. |
@@ -46,6 +46,6 @@ Each rule emits a finding code. Several severities depend on the options below.
 | `warnOnStaleSaved` | Warn when the saved `SOA` serial is newer than what authoritative servers publish. | `true` |
 | `minNameServers` | Below this count, a warning is emitted (RFC 1034 recommends at least 2). | `2` |
 
-## In happyDomain
+## In HappyDomain
 
 Enable the Authoritative consistency checker from the **Checks** tab of an Origin service. See {{< relref "/pages/checks" >}} for the full workflow. To compare what *recursive resolvers around the world* see against the authoritative answer, pair it with {{< relref "/reference/checkers/resolver-propagation" >}}.

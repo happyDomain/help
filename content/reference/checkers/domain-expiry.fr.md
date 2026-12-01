@@ -33,10 +33,10 @@ Le vérificateur expose également une métrique, `domain_expiry_days_remaining`
 | Seuil critique (jours) | Nombre de jours avant l'expiration déclenchant une alerte critique. Doit être positif. | 7 |
 
 {{% callout style="info" title="Le critique doit être inférieur à l'avertissement" %}}
-Le seuil critique doit être strictement inférieur au seuil d'avertissement. happyDomain refuse une configuration où `critical_days` est supérieur ou égal à `warning_days`.
+Le seuil critique doit être strictement inférieur au seuil d'avertissement. HappyDomain refuse une configuration où `critical_days` est supérieur ou égal à `warning_days`.
 {{% /callout %}}
 
-## Dans happyDomain
+## Dans HappyDomain
 
 Activez ce vérificateur depuis la vue **Vérifications** du domaine ; consultez {{< relref "/pages/checks" >}} pour savoir comment configurer et planifier les vérifications. Le nom de domaine est renseigné automatiquement.
 

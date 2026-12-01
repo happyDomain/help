@@ -41,7 +41,7 @@ DANE is only trustworthy when the TLSA records are served from a DNSSEC-signed z
 
 The domain, subdomain and TLSAs service are filled in automatically.
 
-## In happyDomain
+## In HappyDomain
 
 Add the TLSA service to the subdomain, then enable this checker from that service's **Checks** tab. See {{< relref "/pages/checks" >}} for configuring and scheduling checks. The checker publishes its endpoints for `checker-tls` to probe, so allow a probe cycle before the first match result appears.
 

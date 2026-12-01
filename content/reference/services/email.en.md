@@ -9,7 +9,7 @@ aliases:
 
 The **E-Mail** service lets you declare the mail servers responsible for a zone, and points you to the companion services that control how mail is sent and authenticated for that domain.
 
-In happyDomain, this service is named **E-Mail servers**: its single job is to publish the `MX` records that tell the rest of the Internet *where* to deliver mail addressed to your domain. Everything that protects *outgoing* mail (proving that a message really comes from you) is handled by separate, dedicated services described further down.
+In HappyDomain, this service is named **E-Mail servers**: its single job is to publish the `MX` records that tell the rest of the Internet *where* to deliver mail addressed to your domain. Everything that protects *outgoing* mail (proving that a message really comes from you) is handled by separate, dedicated services described further down.
 
 ## Receiving mail: MX records
 
@@ -35,7 +35,7 @@ The E-Mail servers service is *single*: a given subdomain can hold only one such
 
 ## Sending mail: authentication and anti-spoofing
 
-Publishing `MX` records is enough to *receive* mail, but it says nothing about which servers are allowed to *send* mail on your behalf. Without that, anyone can forge messages using your domain. happyDomain offers several dedicated services, each managing its own DNS records, to establish that posture:
+Publishing `MX` records is enough to *receive* mail, but it says nothing about which servers are allowed to *send* mail on your behalf. Without that, anyone can forge messages using your domain. HappyDomain offers several dedicated services, each managing its own DNS records, to establish that posture:
 
 - **SPF** (*Sender Policy Framework*) — a `TXT` record, usually at the zone apex, that lists the servers authorized to send mail for the domain. Receivers compare the sending server against this list.
 - **DKIM** (*DomainKeys Identified Mail*) — publishes the public half of a signing key as a `TXT` record under a `._domainkey` selector. Your mail servers sign outgoing messages, and receivers verify the signature against this published key.
@@ -50,7 +50,7 @@ These services are independent of the E-Mail servers service. You can add only t
 
 ## In the zone editor
 
-To configure mail for a subdomain in the happyDomain zone editor:
+To configure mail for a subdomain in the HappyDomain zone editor:
 
 1. Add the **E-Mail servers** service to the subdomain and fill in one line per mail server, with its priority and hostname.
 2. Add **SPF**, **DKIM** and **DMARC** as their own services on the relevant subdomain (SPF and DMARC usually at the apex). Each one presents a dedicated form rather than raw record text.

@@ -2,7 +2,7 @@
 date: 2026-06-10T12:00:00+02:00
 title: Se connecter
 weight: 200
-description: "Connectez-vous à happyDomain et récupérez un mot de passe oublié"
+description: "Connectez-vous à HappyDomain et récupérez un mot de passe oublié"
 ---
 
 Une fois votre [compte créé]({{% relref "signup" %}}) et votre adresse e-mail validée, vous pouvez vous connecter pour accéder à vos domaines.
@@ -11,7 +11,7 @@ Une fois votre [compte créé]({{% relref "signup" %}}) et votre adresse e-mail 
 
 Sur la page de connexion, saisissez l'adresse e-mail et le mot de passe choisis lors de l'inscription, puis cliquez sur « C'est parti ».
 
-![La page de connexion d'happyDomain](happydomain-login-page.webp)
+![La page de connexion d'HappyDomain](happydomain-login-page.webp)
 
 Si les identifiants sont corrects, vous arrivez sur votre tableau de bord. Sinon, un message d'erreur s'affiche : vérifiez votre adresse et votre mot de passe, puis réessayez.
 
@@ -27,7 +27,7 @@ Lorsque le serveur est configuré pour cela, un bouton supplémentaire permet de
 
 Si vous ne vous souvenez plus de votre mot de passe, cliquez sur « Mot de passe oublié ? » sous le formulaire de connexion.
 
-![La page de récupération de mot de passe d'happyDomain](happydomain-forget-password-page.webp)
+![La page de récupération de mot de passe d'HappyDomain](happydomain-forget-password-page.webp)
 
 Saisissez l'adresse e-mail de votre compte, puis cliquez sur « Envoyer le lien de récupération ». Si un compte correspond, un message contenant un lien de récupération est envoyé à cette adresse.
 

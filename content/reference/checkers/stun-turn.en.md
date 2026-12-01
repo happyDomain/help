@@ -50,6 +50,6 @@ This is a **service-level** checker. It runs SRV discovery (or uses an explicit 
 The authentication, relay-public and relay-echo rules only run when valid TURN credentials are provided — either a username/password pair or a REST API shared secret. Without them, the checker still validates discovery, reachability, TLS and STUN binding, but cannot exercise the TURN relay path.
 {{% /callout %}}
 
-## In happyDomain
+## In HappyDomain
 
 Enable this checker from the **Checks** tab of the relevant service; see {{< relref "/pages/checks" >}} for how to configure and schedule checks. The zone is filled in automatically; supply a server URI and TURN credentials as needed for your deployment.

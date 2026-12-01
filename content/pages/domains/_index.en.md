@@ -7,14 +7,14 @@ aliases:
 weight: 300
 ---
 
-happyDomain provides you with a unified graphical interface with modern features, regardless of where your domain names are hosted. They can be on a DNS server (PowerDNS, bind, knot, ...) of your own, or with one or several providers (around 50 are currently supported).
+HappyDomain provides you with a unified graphical interface with modern features, regardless of where your domain names are hosted. They can be on a DNS server (PowerDNS, bind, knot, ...) of your own, or with one or several providers (around 50 are currently supported).
 
 
 ## Your domains
 
-The home page presents the list of all the domains managed by happyDomain, whatever their host:
+The home page presents the list of all the domains managed by HappyDomain, whatever their host:
 
-![The domains managed by happyDomain](domain-list.webp)
+![The domains managed by HappyDomain](domain-list.webp)
 
 Click one of the domains to start [make changes]({{% relref "domain-abstract" %}}) (add a sub-domain, add a service, ...).
 
@@ -29,7 +29,7 @@ You can [add new host]({{% relref "provider-new-choice" %}}) by clicking on the 
 
 Clicking on a row in this table will filter the list of domains to show only domains managed by this host.
 
-You will also see, if the host allows you to list the domains that belong to you, the domains that you can add to happyDomain:
+You will also see, if the host allows you to list the domains that belong to you, the domains that you can add to HappyDomain:
 
 ![Domain filtering according to the hosting provider](filtered-by-provider.webp)
 
@@ -47,7 +47,7 @@ Note that you will not be able to remove the host as long as domains referring t
 
 ## Add a domain
 
-You have a new domain you want to manage in happyDomain? Start by entering its name in the field above the list. You will then be guided to the screen [to choose the host]({{% relref "domain-new" %}}).
+You have a new domain you want to manage in HappyDomain? Start by entering its name in the field above the list. You will then be guided to the screen [to choose the host]({{% relref "domain-new" %}}).
 
 ![Location to add a domain that is not listed](new-domain.webp)
 

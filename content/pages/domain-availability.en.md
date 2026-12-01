@@ -6,7 +6,7 @@ weight: 1800
 description: "Check whether a domain is available for registration, and inspect any domain with the WHOIS and DNS resolver tools"
 ---
 
-happyDomain bundles a few diagnostic tools that work on any domain name, whether or not you manage it in happyDomain. They let you check if a name is available for registration, look up its registration details (WHOIS), and query its DNS records directly (resolver).
+HappyDomain bundles a few diagnostic tools that work on any domain name, whether or not you manage it in HappyDomain. They let you check if a name is available for registration, look up its registration details (WHOIS), and query its DNS records directly (resolver).
 
 ## Availability checker
 
@@ -52,7 +52,7 @@ The **WHOIS** tool shows the public registration information of a domain: its re
 
 <!-- TODO: screenshot of the WHOIS lookup page -->
 
-Enter a domain name and run the lookup. happyDomain then displays a clear summary of the collected information:
+Enter a domain name and run the lookup. HappyDomain then displays a clear summary of the collected information:
 
 - **Status**: the registration statuses returned for the domain (for example `active`, `clientTransferProhibited`, a `hold` state, etc.), shown as colour-coded badges.
 - **Creation date** and **Expiration date**: when the domain was first registered and when its registration is due to expire. The expiration is accompanied by a progress bar and a countdown, which turns orange then red as the date approaches.
@@ -78,10 +78,10 @@ Enter a domain name and run the query. By default, every record type is requeste
 - **Resolver**: choose which DNS resolver to send the query to. Several well-known public resolvers are offered, and you can pick **Custom** to enter the address of any resolver you want to test against.
 - **Show DNSSEC records**: include the DNSSEC-related records (`RRSIG`, `NSEC`, `NSEC3`) in the results, which are hidden by default.
 
-If you manage domains in happyDomain, their names are suggested as you type the domain to query.
+If you manage domains in HappyDomain, their names are suggested as you type the domain to query.
 
 Results are grouped by record type, and each entry shows its fields together with its TTL. When the domain exists but has no record of the requested type, a message says so explicitly.
 
-{{% callout style="tip" title="Resolver vs. your zone in happyDomain" icon="lightbulb" %}}
-The resolver shows what is **currently published** by the authoritative servers, which may differ from a draft zone you are editing in happyDomain until you [publish your changes]({{% relref "publish-changes" %}}).
+{{% callout style="tip" title="Resolver vs. your zone in HappyDomain" icon="lightbulb" %}}
+The resolver shows what is **currently published** by the authoritative servers, which may differ from a draft zone you are editing in HappyDomain until you [publish your changes]({{% relref "publish-changes" %}}).
 {{% /callout %}}

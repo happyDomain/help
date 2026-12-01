@@ -6,7 +6,7 @@ weight: 1100
 description: "Navigate and manage the subdomains of a domain: the subdomain list, the tree view, and how to create a new subdomain path"
 ---
 
-A domain is rarely flat: it is made of a root (the apex, written `@`) and a hierarchy of subdomains such as `www`, `mail`, or `blog.staging`. happyDomain presents this hierarchy in a clear, navigable way so you can quickly find and manage each part of your zone.
+A domain is rarely flat: it is made of a root (the apex, written `@`) and a hierarchy of subdomains such as `www`, `mail`, or `blog.staging`. HappyDomain presents this hierarchy in a clear, navigable way so you can quickly find and manage each part of your zone.
 
 ## The subdomain list
 
@@ -38,7 +38,7 @@ A dialog opens asking for the new subdomain to create under your domain. Type th
 
 ![The new-subdomain creation dialog](happydomain-modal-new-subdomain.webp)
 
-The name is validated as you type. You only need to provide the part to the left of your domain name; happyDomain appends the domain for you.
+The name is validated as you type. You only need to provide the part to the left of your domain name; HappyDomain appends the domain for you.
 
 {{% callout style="tip" title="Apex and nested paths" icon="sitemap" %}}
 Leave the field empty (or use `@`) to target the domain apex itself. You can also create several levels at once by typing a dotted path such as `a.b.c`: the intermediate levels are created as needed.
@@ -46,7 +46,7 @@ Leave the field empty (or use `@`) to target the domain apex itself. You can als
 
 ### 2. Add a first service
 
-Creating a subdomain only makes sense if it carries at least one service, so happyDomain chains directly into the service selector once you confirm the name. Pick the service type and fill in its form exactly as described in [Services]({{% relref "services" %}}).
+Creating a subdomain only makes sense if it carries at least one service, so HappyDomain chains directly into the service selector once you confirm the name. Pick the service type and fill in its form exactly as described in [Services]({{% relref "services" %}}).
 
 The new subdomain then appears in the sidebar and in the main panel, with the service you just added.
 
@@ -63,4 +63,4 @@ Next to the **Add a subdomain** button, a menu gives access to domain-wide actio
 - configuring [checks]({{% relref "checks" %}}) for the domain;
 - running a WHOIS lookup;
 - viewing or re-importing the zone, or uploading a zone file;
-- removing the domain from happyDomain.
+- removing the domain from HappyDomain.

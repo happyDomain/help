@@ -11,7 +11,7 @@ weight: 600
 You access this screen either:
 
 - when you want to add a host, after having selected the provider,
-- when you want to change the connection settings between happyDomain and a host, for example on the [home page]({{% relref "domains#modify-or-remove-a-host" %}}).
+- when you want to change the connection settings between HappyDomain and a host, for example on the [home page]({{% relref "domains#modify-or-remove-a-host" %}}).
 
 ## Connection name
 
@@ -21,5 +21,5 @@ This name will only be used to allow you to easily identify the host of your dom
 
 ## Other fields
 
-Each host needs different information to establish a connection with happyDomain.
+Each host needs different information to establish a connection with HappyDomain.
 Follow the instructions on each screen.

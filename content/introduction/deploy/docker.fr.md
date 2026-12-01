@@ -4,10 +4,10 @@ title: Avec Docker
 weight: 15
 ---
 
-happyDomain est sponsorisé par Docker.
+HappyDomain est sponsorisé par Docker.
 Vous trouverez notre image officielle sur [le Docker Hub](https://hub.docker.com/r/happydomain/happydomain/).
 
-L'image exécute happyDomain en tant que processus unique avec une base de données LevelDB stockée sur le disque : aucune base de données supplémentaire à configurer. **Tous les vérificateurs (*checkers*) livrés avec happyDomain sont intégrés au binaire**, un conteneur unique constitue donc déjà un happyDomain complet.
+L'image exécute HappyDomain en tant que processus unique avec une base de données LevelDB stockée sur le disque : aucune base de données supplémentaire à configurer. **Tous les vérificateurs (*checkers*) livrés avec HappyDomain sont intégrés au binaire**, un conteneur unique constitue donc déjà un HappyDomain complet.
 
 
 ## Versions, étiquettes et architectures supportées
@@ -58,9 +58,9 @@ docker run \
 C'est la configuration que nous recommandons pour **la quasi-totalité des
 déploiements**, de l'instance personnelle à l'instance d'entreprise. Il s'agit
 du fichier que vous trouverez à la racine du
-[dépôt happyDomain](https://github.com/happyDomain/happydomain/blob/master/docker-compose.yml).
+[dépôt HappyDomain](https://github.com/happyDomain/happydomain/blob/master/docker-compose.yml).
 
-En plus d'happyDomain, il fait tourner les quelques services tiers que certains
+En plus d'HappyDomain, il fait tourner les quelques services tiers que certains
 vérificateurs doivent contacter (DNSViz, Zonemaster et le testeur de fédération
 Matrix), ainsi qu'un résolveur récursif local afin que les résolutions DNS ne
 dépendent pas du résolveur de votre hébergeur.
@@ -157,8 +157,8 @@ networks:
         - subnet: ${HAPPYDOMAIN_SUBNET:-172.28.0.0/24}
 ```
 
-Avec cette pile, **tous les vérificateurs livrés avec happyDomain sont
-disponibles** : ils s'exécutent dans le processus happyDomain, et les trois
+Avec cette pile, **tous les vérificateurs livrés avec HappyDomain sont
+disponibles** : ils s'exécutent dans le processus HappyDomain, et les trois
 services ci-dessus ne fournissent que les moteurs d'analyse externes dont deux
 ou trois d'entre eux ont besoin.
 
@@ -168,28 +168,28 @@ ou trois d'entre eux ont besoin.
 Il y a ici deux questions distinctes, et les confondre est une source classique
 de malentendus.
 
-**D'abord, comment happyDomain sait-il qu'un vérificateur existe ?** Seulement
+**D'abord, comment HappyDomain sait-il qu'un vérificateur existe ?** Seulement
 deux réponses :
 
 - **intégré** (*built-in*) : le vérificateur est compilé dans le binaire
-  happyDomain. Tous les vérificateurs que nous distribuons sont disponibles
+  HappyDomain. Tous les vérificateurs que nous distribuons sont disponibles
   ainsi, c'est le fonctionnement des déploiements ci-dessus ;
 - **greffon** (*plugin*) : une bibliothèque partagée (`.so`) déposée dans un
   répertoire indiqué par `-plugins-directory` et chargée au démarrage. C'est le
-  seul moyen d'ajouter un vérificateur qui ne fait *pas* partie d'happyDomain,
+  seul moyen d'ajouter un vérificateur qui ne fait *pas* partie d'HappyDomain,
   écrit pour vos propres besoins ou fourni par un tiers, sans avoir à modifier
   puis recompiler le serveur. Cela nécessite une **étiquette d'image `-cgo`** :
   l'image par défaut est une version statique, sans prise en charge des
   greffons (voir [Greffons]({{% relref "/reference/plugins" %}})).
 
 **Ensuite, où le travail s'exécute-t-il réellement ?** Par défaut, un
-vérificateur enregistré s'exécute dans le processus happyDomain. Si vous
+vérificateur enregistré s'exécute dans le processus HappyDomain. Si vous
 définissez `HAPPYDOMAIN_CHECKER_<ID>_ENDPOINT`, il délègue à la place la collecte
 à un **conteneur autonome** qui expose ce vérificateur en HTTP.
 
 La conséquence importante : un conteneur de vérificateur n'est *pas* un moyen
 d'ajouter un vérificateur. Le réglage `endpoint` n'existe que pour les
-vérificateurs qu'happyDomain connaît déjà ; un vérificateur maison doit donc
+vérificateurs qu'HappyDomain connaît déjà ; un vérificateur maison doit donc
 d'abord être chargé sous forme de greffon, et seulement ensuite vous pourrez le
 faire pointer vers un conteneur.
 
@@ -201,7 +201,7 @@ plus de mémoire vive, davantage de pièces mobiles et une expérience de débog
 nettement moins agréable lorsque l'un d'eux se comporte mal.
 
 À moins d'exploiter une instance à une échelle où ce compromis est rentable, ou
-d'avoir besoin d'un vérificateur qui n'est pas livré avec happyDomain, restez
+d'avoir besoin d'un vérificateur qui n'est pas livré avec HappyDomain, restez
 sur le fichier `docker compose` ci-dessus. Si vous en avez réellement besoin,
 consultez
 [Exécuter les vérificateurs dans des conteneurs séparés]({{% relref "checkers-containers" %}}).
@@ -214,7 +214,7 @@ les images ne suffit pas toujours : une nouvelle version peut s'accompagner
 d'un nouveau service (un vérificateur qui a besoin de son propre moteur
 d'analyse, par exemple) ou de nouveaux paramètres à déclarer. Comparez votre
 fichier avec celui du
-[dépôt happyDomain](https://github.com/happyDomain/happydomain/blob/master/docker-compose.yml),
+[dépôt HappyDomain](https://github.com/happyDomain/happydomain/blob/master/docker-compose.yml),
 et reportez dans votre copie les changements qui vous concernent :
 
 ```
@@ -253,7 +253,7 @@ docker rm -f my_container
 
 ## Interface d'administration
 
-happyDomain expose des commandes d'administration à travers un socket Unix.
+HappyDomain expose des commandes d'administration à travers un socket Unix.
 Le conteneur inclut l'utilitaire `hadmin` :
 
 ```

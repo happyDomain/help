@@ -64,6 +64,6 @@ Each rule emits a stable finding `code` so results can be matched deterministica
 | `minNameServers` | Below this count, the delegation is reported as a warning (RFC 1034 recommends at least 2). | `2` |
 | `allowGlueMismatch` | When disabled, glue/address mismatches between parent and child are reported as critical. | `false` |
 
-## In happyDomain
+## In HappyDomain
 
 Enable the Delegation checker from the **Checks** tab of a Delegation service. See {{< relref "/pages/checks" >}} for the full workflow. For consistency *between* the authoritative servers of the apex itself (rather than the parent/child hand-off), see {{< relref "/reference/checkers/authoritative-consistency" >}}; for the DNSSEC hygiene of the signed zone, see {{< relref "/reference/checkers/dnssec" >}}.

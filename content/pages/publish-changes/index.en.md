@@ -6,7 +6,7 @@ weight: 1300
 description: "Review the diff of your pending changes, choose exactly which ones to apply, and publish them to your provider"
 ---
 
-When you make a change in happyDomain, it is not sent to your hosting provider straight away. Your edits accumulate in a working copy, and nothing reaches your provider until you decide to publish. Before that happens, happyDomain lets you review the exact list of changes that your edits produce, fine-tune what will be applied, and record a message for your history.
+When you make a change in HappyDomain, it is not sent to your hosting provider straight away. Your edits accumulate in a working copy, and nothing reaches your provider until you decide to publish. Before that happens, HappyDomain lets you review the exact list of changes that your edits produce, fine-tune what will be applied, and record a message for your history.
 
 ## Opening the diff
 
@@ -14,7 +14,7 @@ In the zone editor, the **Publish my changes** button shows a small counter with
 
 ![The Publish my changes button with its pending-changes counter](happydomain-publish-changes-button.webp)
 
-happyDomain computes the difference between the zone as it currently lives at your provider and the working copy you have been editing. If everything is already in sync, you will simply see a message telling you there is nothing to apply.
+HappyDomain computes the difference between the zone as it currently lives at your provider and the working copy you have been editing. If everything is already in sync, you will simply see a message telling you there is nothing to apply.
 
 ## Understanding the diff
 
@@ -52,7 +52,7 @@ The diff describes the technical operations, but your message is what makes your
 
 ## A confirmation step for safety
 
-Depending on your [account preferences]({{% relref "settings" %}}), happyDomain may show an extra confirmation screen after you choose to apply:
+Depending on your [account preferences]({{% relref "settings" %}}), HappyDomain may show an extra confirmation screen after you choose to apply:
 
 - It asks your provider to **prepare** the corrections, then shows you exactly how many operations the provider will actually run for your selection.
 - If that number differs from what you selected (for instance because a change was already applied, or the provider expands one change into several), a warning is displayed so you can double-check before confirming.
@@ -63,6 +63,6 @@ You can configure whether this confirmation appears always, never, or only when 
 
 ## After publishing
 
-Once you confirm, happyDomain sends the selected changes to your provider and records the operation, with your message, in the domain's log. From there you can review past deployments at any time, and roll back to an earlier state if needed; see {{% relref "domain-history" %}}.
+Once you confirm, HappyDomain sends the selected changes to your provider and records the operation, with your message, in the domain's log. From there you can review past deployments at any time, and roll back to an earlier state if needed; see {{% relref "domain-history" %}}.
 
 To inspect the resulting zone itself rather than the diff, or to keep a copy as a standard zone file, see {{% relref "import-export" %}}.

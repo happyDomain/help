@@ -9,37 +9,37 @@ You almost certainly don't need this page. The compose file described in
 [Using Docker]({{% relref "docker" %}}) already gives you **every checker we
 ship**, with the exact same results. Splitting them into containers adds no
 feature; it only changes where they run. (Adding a checker that is *not* part
-of happyDomain is a different question, and the answer there is usually a
+of HappyDomain is a different question, and the answer there is usually a
 [plugin]({{% relref "/reference/plugins" %}}).)
 {{% /callout %}}
 
 
 ## Why this exists
 
-happyDomain has to **know** a checker before it can run it. There are exactly
+HappyDomain has to **know** a checker before it can run it. There are exactly
 two ways to register one:
 
-- **built-in**, compiled into the happyDomain binary. Every checker we ship is
+- **built-in**, compiled into the HappyDomain binary. Every checker we ship is
   available this way, and it is the default;
 - **plugin**, a shared library loaded at start-up from a directory given with
   `-plugins-directory`. This is the only way to register a checker that isn't
-  part of happyDomain, such as one written in-house. It requires a `-cgo` build
-  of happyDomain and a platform where Go supports plugins.
+  part of HappyDomain, such as one written in-house. It requires a `-cgo` build
+  of HappyDomain and a platform where Go supports plugins.
 
 Once a checker is registered, you can decide **where its work runs**: inside the
-happyDomain process (the default), or in a **standalone container** it delegates
+HappyDomain process (the default), or in a **standalone container** it delegates
 to over HTTP. That is what this page is about.
 
 {{% callout style="note" title="A container does not register a checker" %}}
 Running `happydomain/checker-<something>` and setting its endpoint only works
-because that checker is already known to happyDomain. Pointing an endpoint at a
+because that checker is already known to HappyDomain. Pointing an endpoint at a
 checker the server has never heard of does nothing: a custom checker must be
 loaded as a plugin first, and only then may it be delegated to a container.
 {{% /callout %}}
 
 Take [`checker-ping`](https://framagit.org/happyDomain/checker-ping), which
 verifies that every IP address of a zone answers ICMP within a given delay. It
-is already inside your happyDomain binary, whichever deployment you choose. If
+is already inside your HappyDomain binary, whichever deployment you choose. If
 you also run the `happydomain/checker-ping` container and set
 `HAPPYDOMAIN_CHECKER_PING_ENDPOINT`, the built-in checker simply forwards the
 work to that container instead of doing it itself. Same checks, same rules,
@@ -51,7 +51,7 @@ same output.
 The split deployment makes sense when:
 
 - you monitor **thousands of zones** and want to scale a hot checker
-  horizontally, independently from the rest of happyDomain;
+  horizontally, independently from the rest of HappyDomain;
 - you need **strong process isolation** between checks, for example because a
   checker needs elevated network capabilities (`NET_RAW` for ICMP) that you
   don't want granted to the main process;
@@ -75,10 +75,10 @@ If none of the reasons above applies to you, go back to
 ## How delegation works
 
 `HAPPYDOMAIN_CHECKER_<ID>_ENDPOINT` is an option **of a registered checker**,
-not a way to declare one. For every checker happyDomain knows about (built-in
+not a way to declare one. For every checker HappyDomain knows about (built-in
 or loaded from a plugin), setting that variable makes it forward the collection
 to the given URL instead of doing the work itself; leaving it empty keeps the
-checker running locally inside the happyDomain process. `<ID>` is the checker's
+checker running locally inside the HappyDomain process. `<ID>` is the checker's
 own identifier; if it doesn't match a registered checker, the variable is
 simply ignored.
 
@@ -378,7 +378,7 @@ docker compose up -d --pull always
 ```
 
 Be aware that here, step one is on you: this file is not generated. When we ship
-a **new checker**, its built-in version arrives with the happyDomain image, but
+a **new checker**, its built-in version arrives with the HappyDomain image, but
 nothing adds the matching container and its `_ENDPOINT` variable to your file.
 Re-read this page after each upgrade and port the new services you want to keep
 delegating; a checker you don't list simply keeps running in-process, which is a
@@ -403,4 +403,4 @@ add the corresponding service:
 The `checker-blacklist` service works without API keys (it uses DNS-based
 blocklists by default), but you can enable additional sources (Google Safe
 Browsing, VirusTotal, abuse.ch URLhaus) by configuring the matching admin
-options from the happyDomain administration interface once the stack is running.
+options from the HappyDomain administration interface once the stack is running.

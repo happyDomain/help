@@ -27,8 +27,8 @@ This is a **service-level** checker. It applies to services of type **Matrix** (
 |--------|---------|---------|
 | Matrix domain | The Matrix `server_name` to test. Filled in automatically from the service. | `matrix.org` |
 
-An additional **admin-level** option, `federationTesterServer`, sets the URL template of the Federation Tester instance to query. It is configured by the happyDomain operator, not per check, and defaults to `https://federationtester.matrix.org/api/report?server_name=%s`.
+An additional **admin-level** option, `federationTesterServer`, sets the URL template of the Federation Tester instance to query. It is configured by the HappyDomain operator, not per check, and defaults to `https://federationtester.matrix.org/api/report?server_name=%s`.
 
-## In happyDomain
+## In HappyDomain
 
 Enable this checker from the **Checks** tab of a Matrix service; see {{< relref "/pages/checks" >}} for how to configure and schedule checks. The Matrix domain is filled in automatically from the service.

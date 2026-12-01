@@ -34,7 +34,7 @@ The checker maps each Zonemaster test module onto a category rule. Every rule em
 | `zonemaster.address` | Address tests (nameserver IP addresses, private/reserved ranges). |
 | `zonemaster.basic` | Basic/system tests (initial reachability and fundamental requirements). |
 
-Zonemaster severities are mapped onto happyDomain statuses: CRITICAL and ERROR → Critical; WARNING → Warning; NOTICE, INFO and DEBUG → Info. Each summary takes the worst status among its category's messages. When Zonemaster returns no message for a category, that rule reports Unknown (not tested).
+Zonemaster severities are mapped onto HappyDomain statuses: CRITICAL and ERROR → Critical; WARNING → Warning; NOTICE, INFO and DEBUG → Info. Each summary takes the worst status among its category's messages. When Zonemaster returns no message for a category, that rule reports Unknown (not tested).
 
 ## Options
 
@@ -45,7 +45,7 @@ Zonemaster severities are mapped onto happyDomain statuses: CRITICAL and ERROR �
 | Result language (`language`, per user) | Language of the returned messages (`en`, `fr`, `de`, `es`, `sv`, `da`, `fi`, `nb`, `nl`, `pt`). | `en` |
 | Zonemaster API URL (`zonemasterAPIURL`, admin) | JSON-RPC endpoint to query. | `https://zonemaster.net/api` |
 
-## In happyDomain
+## In HappyDomain
 
 Enable this checker for the domain from the **Checks** view. See {{< relref "/pages/checks" >}} for scheduling and reading checks.
 

@@ -6,14 +6,14 @@ weight: 30
 
 [BIND](https://www.isc.org/bind/) is an authoritative and recursive DNS server developed by the [Internet Systems Consortium](https://isc.org).
 
-It is possible to use it with happyDomain through [Dynamic DNS (RFC 2136)](https://www.rfc-editor.org/rfc/rfc2136), which works with a remote server, or by editing the zone files directly, when happyDomain runs on the same host.
+It is possible to use it with HappyDomain through [Dynamic DNS (RFC 2136)](https://www.rfc-editor.org/rfc/rfc2136), which works with a remote server, or by editing the zone files directly, when HappyDomain runs on the same host.
 
-This documentation will guide you through configuring BIND to enable Dynamic DNS and connect your domains to happyDomain, then through the zone file alternative.
+This documentation will guide you through configuring BIND to enable Dynamic DNS and connect your domains to HappyDomain, then through the zone file alternative.
 
 
 ## Configure BIND to enable Dynamic DNS
 
-First, you need to edit the main BIND configuration file (usually `/etc/named.conf` or `/etc/bind/named.conf` depending on your distribution) to add a secret that will be shared between happyDomain and BIND to authenticate the changes. Then you must indicate which domains will be managed by happyDomain.
+First, you need to edit the main BIND configuration file (usually `/etc/named.conf` or `/etc/bind/named.conf` depending on your distribution) to add a secret that will be shared between HappyDomain and BIND to authenticate the changes. Then you must indicate which domains will be managed by HappyDomain.
 
 ### Adding a Shared Secret
 
@@ -28,7 +28,7 @@ key "happydomain" {
 
 Replace `<SOME_SECRET>` with a string obtained using `openssl rand -base64 48`.
 
-### Creating an Authorization Rule for happyDomain
+### Creating an Authorization Rule for HappyDomain
 
 In addition to the key, you must specify how the key can be used by defining an ACL and allowing updates from it.
 
@@ -82,15 +82,15 @@ After modifying the configuration file, reload the BIND service to apply the cha
 rndc reload
 ```
 
-## Link happyDomain and BIND
+## Link HappyDomain and BIND
 
-Once BIND is well configured, you can link it to happyDomain using [the *Dynamic DNS* connector]({{% ref "/pages/provider-new-choice.md" %}}) :
+Once BIND is well configured, you can link it to HappyDomain using [the *Dynamic DNS* connector]({{% ref "/pages/provider-new-choice.md" %}}) :
 
 ![The Dynamic DNS connector on the host selection page](/img/choose-dynamic-dns.webp)
 
 Follow these steps:
 
-1. Navigate to the Dynamic DNS connector on the host selection page in happyDomain.
+1. Navigate to the Dynamic DNS connector on the host selection page in HappyDomain.
 2. Fill in the form with the address where your BIND server is accessible.
 3. Fill in the Key fields with the information from the `key` section in the BIND configuration:
     - **Key Name**: corresponds to the key name in BIND's configuration (e.g., `happydomain`).
@@ -99,12 +99,12 @@ Follow these steps:
 
 Once the provider is added, it does not allow you to list existing domains, but you can still manually add all your domains.
 
-By following these steps, you will have configured BIND to work with happyDomain using Dynamic DNS, ensuring secure and authenticated DNS updates.
+By following these steps, you will have configured BIND to work with HappyDomain using Dynamic DNS, ensuring secure and authenticated DNS updates.
 
 
 ## Editing zone files directly
 
-When happyDomain runs on the same host as BIND, it can also edit the zone files on disk instead of going through Dynamic DNS. This is the *Bind files/RFC 1035* connector.
+When HappyDomain runs on the same host as BIND, it can also edit the zone files on disk instead of going through Dynamic DNS. This is the *Bind files/RFC 1035* connector.
 
 As it gives access to the local file system, this connector is disabled by default and has to be enabled by the administrator of the instance, who must declare which directory it may use:
 

@@ -35,7 +35,7 @@ Les signaux issus de la résolution DNS (NXDOMAIN, SERVFAIL, réponse vide) fonc
 |--------|---------------|--------|
 | Ignorer la résolution DNS en direct | Lorsqu'elle est activée, le vérificateur ne rapporte que la structure statique des enregistrements pointeurs (analyse hors ligne), sans résoudre les cibles. | `false` |
 
-## Dans happyDomain
+## Dans HappyDomain
 
 Activez ce vérificateur sur le domaine depuis la vue {{< relref "/pages/checks" >}} ; le nom de domaine et le contenu de la zone sont renseignés automatiquement. Étant de niveau zone, il s'exécute sur l'ensemble de la zone en une seule passe.
 

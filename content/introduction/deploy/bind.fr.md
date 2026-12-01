@@ -6,14 +6,14 @@ weight: 30
 
 [BIND](https://www.isc.org/bind/) est un serveur DNS récursif et faisant autorité développé par l'[Internet Systems Consortium](https://isc.org).
 
-Il est possible de l'utiliser avec happyDomain en passant par le [Dynamic DNS (RFC 2136)](https://www.rfc-editor.org/rfc/rfc2136), qui fonctionne avec un serveur distant, ou en modifiant directement les fichiers de zone, lorsque happyDomain s'exécute sur la même machine.
+Il est possible de l'utiliser avec HappyDomain en passant par le [Dynamic DNS (RFC 2136)](https://www.rfc-editor.org/rfc/rfc2136), qui fonctionne avec un serveur distant, ou en modifiant directement les fichiers de zone, lorsque HappyDomain s'exécute sur la même machine.
 
-Cette documentation vous guidera dans la configuration de BIND pour activer le DNS dynamique, puis pour relier ensemble happyDomain et votre serveur BIND, et enfin dans l'alternative par fichiers de zone.
+Cette documentation vous guidera dans la configuration de BIND pour activer le DNS dynamique, puis pour relier ensemble HappyDomain et votre serveur BIND, et enfin dans l'alternative par fichiers de zone.
 
 
 ## Configurer BIND pour activer le DNS dynamique
 
-Tout d'abord, vous devez modifier le fichier de configuration principal de BIND (généralement `/etc/named.conf` ou `/etc/bind/named.conf` selon votre distribution) pour ajouter un secret qui sera partagé entre happyDomain et BIND pour authentifier les modifications. Ensuite, vous devez indiquer quels domaines seront gérés par happyDomain.
+Tout d'abord, vous devez modifier le fichier de configuration principal de BIND (généralement `/etc/named.conf` ou `/etc/bind/named.conf` selon votre distribution) pour ajouter un secret qui sera partagé entre HappyDomain et BIND pour authentifier les modifications. Ensuite, vous devez indiquer quels domaines seront gérés par HappyDomain.
 
 ### Ajouter un secret partagé
 
@@ -28,7 +28,7 @@ key "happydomain" {
 
 Remplacez `<SOME_SECRET>` par une chaîne obtenue en utilisant `openssl rand -base64 48`.
 
-### Créer une règle d'autorisation pour happyDomain
+### Créer une règle d'autorisation pour HappyDomain
 
 En plus de la clé, vous devez spécifier comment la clé peut être utilisée en définissant une ACL et en autorisant les mises à jour à partir de celle-ci.
 
@@ -82,9 +82,9 @@ Après avoir modifié le fichier de configuration, rechargez le service BIND pou
 rndc reload
 ```
 
-## Lier happyDomain et BIND
+## Lier HappyDomain et BIND
 
-Une fois BIND bien configuré, vous pouvez le lier à happyDomain en utilisant [le connecteur *Dynamic DNS*]({{% ref "/pages/provider-new-choice.md" %}}) :.
+Une fois BIND bien configuré, vous pouvez le lier à HappyDomain en utilisant [le connecteur *Dynamic DNS*]({{% ref "/pages/provider-new-choice.md" %}}) :.
 
 ![Le connecteur Dynamic DNS sur la page de choix de l'hébergeur](/img/choose-dynamic-dns.webp)
 
@@ -96,12 +96,12 @@ Remplissez ensuite le formulaire avec l'adresse à laquelle votre serveur BIND e
 
 Une fois le fournisseur ajouté, il ne permet pas de lister les domaines existants, mais vous pouvez toujours ajouter manuellement tous vos domaines.
 
-En suivant ces étapes, vous aurez configuré BIND pour fonctionner avec happyDomain en utilisant le DNS dynamique, assurant des mises à jour DNS sécurisées et authentifiées.
+En suivant ces étapes, vous aurez configuré BIND pour fonctionner avec HappyDomain en utilisant le DNS dynamique, assurant des mises à jour DNS sécurisées et authentifiées.
 
 
 ## Modifier directement les fichiers de zone
 
-Lorsque happyDomain s'exécute sur la même machine que BIND, il peut également modifier les fichiers de zone sur le disque, au lieu de passer par le DNS dynamique. C'est le rôle du connecteur *Bind files/RFC 1035*.
+Lorsque HappyDomain s'exécute sur la même machine que BIND, il peut également modifier les fichiers de zone sur le disque, au lieu de passer par le DNS dynamique. C'est le rôle du connecteur *Bind files/RFC 1035*.
 
 Comme il donne accès au système de fichiers local, ce connecteur est désactivé par défaut et doit être activé par l'administrateur de l'instance, qui doit déclarer le répertoire qu'il pourra utiliser :
 

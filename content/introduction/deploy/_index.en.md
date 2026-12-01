@@ -5,7 +5,7 @@ type: chapter
 weight: 40
 ---
 
-Depending on your concerns, happyDomain can be deployed in different kind of environment.
+Depending on your concerns, HappyDomain can be deployed in different kind of environment.
 Thanks to some modularity, there is certainly a path to your needs.
 
 ---

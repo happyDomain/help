@@ -6,12 +6,12 @@ weight: 31
 
 [Knot](https://knot-dns.cz) is an authoritative DNS server developed by the [cz.nic](https://nic.cz) association.
 
-It is possible to use it with happyDomain through [Dynamic DNS (RFC 2136)](https://www.rfc-editor.org/rfc/rfc2136).
+It is possible to use it with HappyDomain through [Dynamic DNS (RFC 2136)](https://www.rfc-editor.org/rfc/rfc2136).
 
 
 ## Configure Knot to enable Dynamic DNS
 
-First, you have to edit the main knot configuration file (usually `/etc/knot/knot.conf`) to add a secret that will be shared between happyDomain and knot to authenticate the changes. Then you have to indicate which domains will be managed by happyDomain.
+First, you have to edit the main knot configuration file (usually `/etc/knot/knot.conf`) to add a secret that will be shared between HappyDomain and knot to authenticate the changes. Then you have to indicate which domains will be managed by HappyDomain.
 
 ### Adding a shared secret {#shared-secret}
 
@@ -28,7 +28,7 @@ key:
 Obviously replace `<SOME_SECRET>` with a string as obtained with `openssl rand -base64 48`.
 
 
-### Creating an authorization rule for happyDomain
+### Creating an authorization rule for HappyDomain
 
 In addition to the key, you must specify in the configuration how the key can be used.
 
@@ -92,10 +92,10 @@ knotc reload
 ```
 
 
-## Link happyDomain and knot
+## Link HappyDomain and knot
 
 
-Once `knot` well configured, you can link it to happyDomain using [the *Dynamic DNS* connector]({{% ref "/pages/provider-new-choice.md" %}}) :
+Once `knot` well configured, you can link it to HappyDomain using [the *Dynamic DNS* connector]({{% ref "/pages/provider-new-choice.md" %}}) :
 
 ![The Dynamic DNS connector on the host selection page](/img/choose-dynamic-dns.webp)
 

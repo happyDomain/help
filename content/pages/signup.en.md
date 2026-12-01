@@ -3,13 +3,13 @@ date: 2026-06-10T12:00:00+02:00
 title: Create an account
 author: nemunaire
 weight: 100
-description: "Sign up for a happyDomain account and validate your email address"
+description: "Sign up for a HappyDomain account and validate your email address"
 ---
 
-Before you can manage your domains, you need a happyDomain account. Creating one takes less than two minutes and only requires an email address and a password.
+Before you can manage your domains, you need a HappyDomain account. Creating one takes less than two minutes and only requires an email address and a password.
 
 {{% callout style="info" title="Where does this account live?" icon="server" %}}
-The account you create here is stored in the database of **this** happyDomain instance only, whichever server you are on. Nothing is sent to happydomain.org unless the address in your browser is `app.happydomain.org` itself, the project's own hosted instance. Self-hosted instances are entirely independent: the administrator who runs the server controls its database and decides whether registration and email verification are even enabled.
+The account you create here is stored in the database of **this** HappyDomain instance only, whichever server you are on. Nothing is sent to happydomain.org unless the address in your browser is `app.happydomain.org` itself, the project's own hosted instance. Self-hosted instances are entirely independent: the administrator who runs the server controls its database and decides whether registration and email verification are even enabled.
 {{% /callout %}}
 
 ## Filling in the sign-up form
@@ -42,7 +42,7 @@ On most servers, an email is sent to the address you provided right after regist
 If you did not receive the message (check your spam folder first), you can request a new one from the email validation page by entering your address again and clicking **Send again**.
 
 {{% callout style="info" title="Servers without email" icon="circle-info" %}}
-Some happyDomain instances run without an email service. On these servers, no validation message is sent: your account is usable immediately and you can [log in]({{% relref "login" %}}) right away.
+Some HappyDomain instances run without an email service. On these servers, no validation message is sent: your account is usable immediately and you can [log in]({{% relref "login" %}}) right away.
 {{% /callout %}}
 
 Once your address is validated, you are redirected to the [login page]({{% relref "login" %}}) where you can sign in with your new credentials.

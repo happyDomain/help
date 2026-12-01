@@ -39,7 +39,7 @@ STARTTLS upgrades are supported for SMTP/submission, IMAP, POP3, and XMPP (c2s a
 
 The list of discovery entries is filled automatically from what other checkers publish and is not user-editable.
 
-## In happyDomain
+## In HappyDomain
 
 The TLS checker is a domain-level check: enable it from the domain's checks view. Because it works on endpoints discovered by other checkers, it pairs naturally with service-level checkers that publish TLS endpoints, such as {{< relref "/reference/checkers/smtp" >}}.
 

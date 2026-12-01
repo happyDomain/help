@@ -4,7 +4,7 @@ title: OpenID Connect
 weight: 25
 ---
 
-happyDomain supports user authentication via the OpenID Connect protocol. If you have an authentication provider (Auth0, Okta, ...) or Identity Provider (IdP) software such as Keycloak, Authentik, Authelia, ... you can use it with happyDomain, and possibly dispense with the embedded registration and authentication system.
+HappyDomain supports user authentication via the OpenID Connect protocol. If you have an authentication provider (Auth0, Okta, ...) or Identity Provider (IdP) software such as Keycloak, Authentik, Authelia, ... you can use it with HappyDomain, and possibly dispense with the embedded registration and authentication system.
 
 
 ## Configuration

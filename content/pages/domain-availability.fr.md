@@ -5,7 +5,7 @@ weight: 1800
 description: "Vérifier si un domaine est disponible à l'enregistrement, et inspecter n'importe quel domaine grâce aux outils WHOIS et résolveur DNS"
 ---
 
-happyDomain embarque quelques outils de diagnostic qui fonctionnent sur n'importe quel nom de domaine, qu'il soit ou non géré dans happyDomain. Ils permettent de vérifier si un nom est disponible à l'enregistrement, de consulter ses informations d'enregistrement (WHOIS), et d'interroger directement ses enregistrements DNS (résolveur).
+HappyDomain embarque quelques outils de diagnostic qui fonctionnent sur n'importe quel nom de domaine, qu'il soit ou non géré dans HappyDomain. Ils permettent de vérifier si un nom est disponible à l'enregistrement, de consulter ses informations d'enregistrement (WHOIS), et d'interroger directement ses enregistrements DNS (résolveur).
 
 ## Vérificateur de disponibilité
 
@@ -51,7 +51,7 @@ L'outil **WHOIS** affiche les informations publiques d'enregistrement d'un domai
 
 <!-- TODO: screenshot of the WHOIS lookup page -->
 
-Saisissez un nom de domaine puis lancez la recherche. happyDomain affiche alors un résumé clair des informations collectées :
+Saisissez un nom de domaine puis lancez la recherche. HappyDomain affiche alors un résumé clair des informations collectées :
 
 - **Statut** : les statuts d'enregistrement renvoyés pour le domaine (par exemple `active`, `clientTransferProhibited`, un état `hold`, etc.), présentés sous forme de badges colorés.
 - **Date de création** et **Date d'expiration** : la date du premier enregistrement du domaine et celle à laquelle son enregistrement doit expirer. L'expiration est accompagnée d'une barre de progression et d'un compte à rebours, qui passe à l'orange puis au rouge à l'approche de l'échéance.
@@ -77,10 +77,10 @@ Saisissez un nom de domaine puis lancez la requête. Par défaut, tous les types
 - **Résolveur** : choisissez le résolveur DNS auquel envoyer la requête. Plusieurs résolveurs publics réputés sont proposés, et vous pouvez sélectionner **Personnalisé** pour saisir l'adresse du résolveur de votre choix.
 - **Afficher les enregistrements DNSSEC** : inclure les enregistrements liés à DNSSEC (`RRSIG`, `NSEC`, `NSEC3`) dans les résultats, masqués par défaut.
 
-Si vous gérez des domaines dans happyDomain, leurs noms vous sont suggérés au fur et à mesure que vous saisissez le domaine à interroger.
+Si vous gérez des domaines dans HappyDomain, leurs noms vous sont suggérés au fur et à mesure que vous saisissez le domaine à interroger.
 
 Les résultats sont regroupés par type d'enregistrement, et chaque entrée affiche ses champs ainsi que son TTL. Lorsque le domaine existe mais ne possède aucun enregistrement du type demandé, un message l'indique explicitement.
 
-{{% callout style="tip" title="Résolveur et votre zone dans happyDomain" icon="lightbulb" %}}
-Le résolveur montre ce qui est **actuellement publié** par les serveurs faisant autorité, ce qui peut différer d'une zone en cours d'édition dans happyDomain tant que vous n'avez pas [publié vos modifications]({{% relref "publish-changes" %}}).
+{{% callout style="tip" title="Résolveur et votre zone dans HappyDomain" icon="lightbulb" %}}
+Le résolveur montre ce qui est **actuellement publié** par les serveurs faisant autorité, ce qui peut différer d'une zone en cours d'édition dans HappyDomain tant que vous n'avez pas [publié vos modifications]({{% relref "publish-changes" %}}).
 {{% /callout %}}

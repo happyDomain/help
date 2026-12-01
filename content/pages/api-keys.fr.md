@@ -2,10 +2,10 @@
 date: 2026-06-10T12:00:00+02:00
 title: Sessions et accès à l'API
 weight: 2200
-description: "Gérez vos sessions actives et utilisez les jetons d'authentification pour appeler l'API REST de happyDomain"
+description: "Gérez vos sessions actives et utilisez les jetons d'authentification pour appeler l'API REST de HappyDomain"
 ---
 
-happyDomain ne propose pas de fonctionnalité distincte de « clés d'API ». À la place, toutes les façons d'accéder à la plateforme, que ce soit via l'interface web ou via l'API REST, reposent sur le même type de **jeton de session**. Gérer ses sessions revient donc aussi à gérer ses accès à l'API.
+HappyDomain ne propose pas de fonctionnalité distincte de « clés d'API ». À la place, toutes les façons d'accéder à la plateforme, que ce soit via l'interface web ou via l'API REST, reposent sur le même type de **jeton de session**. Gérer ses sessions revient donc aussi à gérer ses accès à l'API.
 
 Vous gérez vos sessions depuis la section sécurité de votre compte, sous « Sessions actives ».
 
@@ -43,7 +43,7 @@ Le jeton se transmet dans l'en-tête HTTP `Authorization`, en tant que jeton « 
 curl -H "Authorization: Bearer VOTRE_JETON_SECRET" https://votre-serveur-happydomain/api/domains
 ```
 
-Remplacez `VOTRE_JETON_SECRET` par le secret que vous avez copié, et l'hôte par l'adresse de votre instance happyDomain. On atteint n'importe quel point d'accès de l'API de la même manière, en envoyant cet en-tête à chaque requête.
+Remplacez `VOTRE_JETON_SECRET` par le secret que vous avez copié, et l'hôte par l'adresse de votre instance HappyDomain. On atteint n'importe quel point d'accès de l'API de la même manière, en envoyant cet en-tête à chaque requête.
 
 ## Révoquer une session
 
