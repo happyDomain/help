@@ -39,7 +39,7 @@ languages:
           url: "https://floss.social/@happyDomain"
 
 params:
-  editURL: "https://framagit.org/happyDNS/help/-/blob/master/content/"
+  editURL: "https://framagit.org/happyDomain/help/-/blob/master/content/"
   author:
     name: "The HappyDomain team"
   # V1 lockup (mark + wordmark). `inlinecontent` inlines the SVG so its
