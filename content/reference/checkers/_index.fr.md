@@ -5,7 +5,7 @@ author: nemunaire
 type: chapter
 weight: 35
 aliases:
-    checkers
+    /checkers
 ---
 
 Les vérificateurs sont les briques de base du système de surveillance de happyDomain. Chacun collecte des données sur un domaine, une zone ou un service, les évalue selon un ensemble de règles, puis rapporte un état clair (OK, Avertissement, Critique ou Erreur).

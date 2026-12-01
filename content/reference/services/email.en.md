@@ -4,7 +4,7 @@ author: Frederic
 title: E-Mail
 description: "Declare the mail servers of a zone (MX records) and the related anti-spoofing services (SPF, DKIM, DMARC) that govern how mail is sent and received."
 aliases:
-    services/email
+    /services/email
 ---
 
 The **E-Mail** service lets you declare the mail servers responsible for a zone, and points you to the companion services that control how mail is sent and authenticated for that domain.

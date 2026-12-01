@@ -4,7 +4,7 @@ author: Frederic
 title: TXT
 weight: 20
 aliases:
-    records/TXT
+    /records/TXT
 description: "The TXT record attaches free-form text to a DNS name. Learn what it is used for and how happyDomain edits it through the Text Record service."
 ---
 

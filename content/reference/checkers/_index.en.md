@@ -5,7 +5,7 @@ author: nemunaire
 type: chapter
 weight: 35
 aliases:
-    checkers
+    /checkers
 ---
 
 Checkers are the building blocks of happyDomain's monitoring system. Each one collects data about a domain, a zone or a service, evaluates it against a set of rules, and reports a clear status (OK, Warning, Critical or Error).

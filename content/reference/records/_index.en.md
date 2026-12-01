@@ -4,6 +4,8 @@ author: Frederic
 title : DNS records
 type: chapter
 weight: 10
+aliases:
+    /records
 ---
 
 {{% pages %}}

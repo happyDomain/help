@@ -3,7 +3,7 @@ date: 2020-12-15T01:01:08+01:00
 title: TXT
 weight: 20
 aliases:
-    records/TXT
+    /records/TXT
 description: "L'enregistrement TXT associe du texte libre à un nom DNS. Découvrez à quoi il sert et comment happyDomain l'édite grâce au service Enregistrement texte."
 ---
 

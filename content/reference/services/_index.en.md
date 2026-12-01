@@ -5,7 +5,7 @@ title: Abstract services
 type: chapter
 weight: 30
 aliases:
-    services
+    /services
 ---
 
 {{% pages %}}

@@ -5,7 +5,7 @@ author: nemunaire
 type: chapter
 weight: 10
 aliases:
-    records
+    /records
 ---
 
 {{% pages %}}

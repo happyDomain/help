@@ -3,7 +3,7 @@ date: 2020-12-15T01:01:08+01:00
 title: E-Mail
 description: "Déclarez les serveurs de courrier d'une zone (enregistrements MX) ainsi que les services complémentaires (SPF, DKIM, DMARC) qui encadrent l'envoi et la réception des courriels."
 aliases:
-    services/email
+    /services/email
 ---
 
 Le service **E-Mail** permet de déclarer les serveurs de courrier responsables d'une zone. Il oriente également vers les services associés, qui régissent la manière dont le courrier est envoyé et authentifié pour le domaine.
