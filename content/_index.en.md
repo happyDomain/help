@@ -30,7 +30,7 @@ Here's an overview of HappyDomain's main features:
 We are a free and open source project: you can use the official interface available at [`www.happydomain.org`](https://www.happydomain.org/), or install it at home.
 The source code is available on [framagit](https://framagit.org/happyDomain/), [GitLab](https://gitlab.com/happyDomain/) or [GitHub](https://github.com/happyDomain/): you can consult it, copy it, give your opinion, report bugs or make modifications, as you wish.
 
-![The HappyDomain home page: see all your domain status](https://www.happydomain.org/img/screenshots/domains-list.webp)
+![A domain dashboard in HappyDomain: a failing ping check, with the history of its measurements](https://www.happydomain.org/img/screenshots/checks-dashboard.webp)
 
 ---
 

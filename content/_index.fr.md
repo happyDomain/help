@@ -30,7 +30,7 @@ Voici un aperçu des principales fonctionnalités d'HappyDomain :
 Nous sommes un projet libre : vous pouvez utiliser l'interface officielle disponible sur [`www.happydomain.org`](https://www.happydomain.org/), ou bien l'installer chez vous.
 Le code source est disponible sur [framagit](https://framagit.org/happyDomain/), [GitLab](https://gitlab.com/happyDomain/) ou encore [GitHub](https://github.com/happyDomain/) : vous pouvez le consulter, le copier, donner votre avis, rapporter des bugs ou y apporter des modifications, à votre guise.
 
-![La page d'accueil d'HappyDomain: gardez un œil sur tous vos domaines](https://www.happydomain.org/img/screenshots/domains-list.webp)
+![Le tableau de bord d'un domaine dans HappyDomain : une vérification de ping en échec, avec l'historique de ses mesures](https://www.happydomain.org/img/screenshots/checks-dashboard.webp)
 
 ---
 
