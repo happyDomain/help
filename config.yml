@@ -7,7 +7,7 @@ theme: hugo-theme-relearn
 
 languages:
   en:
-    title: "happyDomain help center"
+    title: "HappyDomain help center"
     label: "English"
     weight: 1
     params:
@@ -23,7 +23,7 @@ languages:
           url: "https://floss.social/@happyDomain"
 
   fr:
-    title: "happyDomain centre d'aide"
+    title: "Centre d'aide HappyDomain"
     weight: 2
     label: "Français"
     params:
@@ -41,26 +41,28 @@ languages:
 params:
   editURL: "https://framagit.org/happyDNS/help/-/blob/master/content/"
   author:
-    name: "The happyDNS team"
-  # Wordmark logo handled by the theme's logo system (replaces the old
-  # layouts/partials/logo.html override that broke after the theme update).
+    name: "The HappyDomain team"
+  # V1 lockup (mark + wordmark). `inlinecontent` inlines the SVG so its
+  # wordmark, drawn in currentColor, follows the variant's --MENU-HEADER-color
+  # and reads on both the light and the dark sidebar.
   logo:
-    src: "/img/happyDomain.png"
-  # The wordmark already reads "happyDomain", so don't render a text title
+    src: "/images/logo.svg?inlinecontent"
+  # The wordmark already reads "HappyDomain", so don't render a text title
   # next to it (a single space resolves to an empty logo title).
   linkTitle: " "
   showVisitedLinks: true
   hideAuthorEmail: true
   mermaid: false
-  # "auto" follows the OS light/dark preference: light -> green, dark ->
-  # relearn-dark. Both must be declared as variants so the theme attaches the
-  # logo to each (the logo is variant-gated since the theme update); otherwise
-  # the logo disappears in dark mode.
+  # 2026 brand palette, mirrored from the website (assets/css/theme-happydomain-*.css).
+  # "auto" follows the OS light/dark preference.
   themeVariant:
     - identifier: auto
-      auto: ["green", "relearn-dark"]
-    - identifier: green
-    - identifier: relearn-dark
+      auto: ["happydomain-light", "happydomain-dark"]
+    - identifier: happydomain-light
+      name: "Light"
+    - identifier: happydomain-dark
+      name: "Dark"
+  themeVariantPrint: happydomain-light
 
 # The relearn theme attaches CSS classes to generated blocks (e.g. the
 # `children` shortcode appends `{class="children ..."}` after its list).

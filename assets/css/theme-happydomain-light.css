@@ -1,0 +1,63 @@
+:root {
+  /* happydomain-light: 2026 brand palette, mirrored from the website
+     (website/assets/scss/bootstrap.scss). Brand green #00aa7d is too light
+     to carry text, so it is only used as a fill; text in green uses 700. */
+  --PRIMARY-color: rgba( 0, 170, 125, 1 ); /* green-500, brand fill */
+  --PRIMARY-HOVER-color: rgba( 0, 139, 101, 1 ); /* green-600 */
+  --SECONDARY-color: rgba( 1, 111, 79, 1 ); /* green-700, green as text */
+  --SECONDARY-HOVER-color: rgba( 0, 84, 58, 1 ); /* green-800 */
+  --ACCENT-color: rgba( 206, 181, 254, 1 ); /* purple-300, search highlights */
+  --ACCENT-HOVER-color: rgba( 187, 145, 254, 1 ); /* purple-400 */
+
+  --MENU-HEADER-color: rgba( 40, 40, 40, 1 ); /* black, colours the wordmark */
+  --MENU-HEADER-BG-color: rgba( 247, 247, 232, 1 ); /* base-3, sidebar */
+  --MENU-HEADER-BORDER-color: rgba( 220, 220, 206, 1 ); /* sand-200 */
+  --MENU-BORDER-color: rgba( 220, 220, 206, 1 ); /* sand-200 */
+  --MENU-SEARCH-color: rgba( 77, 77, 77, 1 ); /* gray-700 */
+  --MENU-SEARCH-BG-color: rgba( 255, 255, 247, 1 ); /* base-1 */
+  --MENU-SEARCH-BORDER-color: rgba( 197, 197, 184, 1 ); /* sand-300 */
+  --MENU-HOME-LINK-color: rgba( 77, 77, 77, 1 ); /* gray-700 */
+  --MENU-HOME-LINK-HOVER-color: rgba( 40, 40, 40, 1 ); /* black */
+  --MENU-HOME-TOP-SEPARATOR-color: rgba( 220, 220, 206, 1 ); /* sand-200 */
+  --MENU-HOME-SEPARATOR-color: rgba( 220, 220, 206, 1 ); /* sand-200 */
+  --MENU-SECTIONS-BG-color: rgba( 247, 247, 232, 1 ); /* base-3 */
+  --MENU-SECTIONS-ACTIVE-BG-color: rgba( 238, 238, 224, 1 ); /* sand-100 */
+  --MENU-SECTIONS-LINK-color: rgba( 77, 77, 77, 1 ); /* gray-700 */
+  --MENU-SECTIONS-LINK-HOVER-color: rgba( 1, 111, 79, 1 ); /* green-700 */
+  --MENU-SECTION-ACTIVE-CATEGORY-color: rgba( 40, 40, 40, 1 ); /* black */
+  --MENU-SECTION-ACTIVE-CATEGORY-BG-color: rgba( 212, 246, 232, 1 ); /* green-100 */
+  --MENU-SECTION-SEPARATOR-color: rgba( 220, 220, 206, 1 ); /* sand-200 */
+  --MENU-VISITED-color: rgba( 0, 170, 125, 1 ); /* green-500, a fill */
+
+  --MAIN-BG-color: rgba( 255, 255, 247, 1 ); /* base-1 */
+  --MAIN-TEXT-color: rgba( 40, 40, 40, 1 ); /* black */
+  --MAIN-TITLES-TEXT-color: rgba( 40, 40, 40, 1 ); /* black */
+  --TOPBAR-BG-color: rgba( 255, 255, 247, 1 ); /* base-1 */
+  --MAIN-TOPBAR-BORDER-color: rgba( 220, 220, 206, 1 ); /* sand-200 */
+
+  --CODE-theme: relearn-light;
+  --CODE-BLOCK-color: rgba( 40, 40, 40, 1 );
+  --CODE-BLOCK-BG-color: rgba( 244, 245, 245, 1 ); /* marble */
+  --CODE-BLOCK-BORDER-color: rgba( 215, 215, 215, 1 ); /* gray-200 */
+  --CODE-INLINE-color: rgba( 1, 111, 79, 1 ); /* green-700 */
+  --CODE-INLINE-BG-color: rgba( 229, 253, 243, 1 ); /* green-50 */
+  --CODE-INLINE-BORDER-color: rgba( 181, 232, 211, 1 ); /* green-200 */
+
+  --BROWSER-theme: light;
+  --MERMAID-theme: redux-color;
+  --OPENAPI-theme: light;
+  --OPENAPI-CODE-theme: idea;
+
+  --TAG-BG-color: rgba( 1, 111, 79, 1 ); /* green-700 */
+
+  --BOX-CAPTION-color: rgba( 255, 255, 255, 1 );
+  --BOX-BG-color: rgba( 255, 255, 247, 1 ); /* base-1 */
+  --BOX-TEXT-color: rgba( 40, 40, 40, 1 );
+  --BOX-NEUTRAL-color: rgba( 197, 197, 184, 1 ); /* sand-300 */
+  --BOX-BLUE-color: rgba( 56, 121, 185, 1 ); /* sky-600, info */
+  --BOX-GREEN-color: rgba( 1, 111, 79, 1 ); /* green-700, tip */
+  --BOX-GREY-color: rgba( 102, 102, 102, 1 ); /* gray-600, note */
+  --BOX-ORANGE-color: rgba( 157, 107, 2, 1 ); /* amber-600, warning */
+  --BOX-RED-color: rgba( 194, 70, 64, 1 ); /* coral-600, danger */
+  --BOX-MAGENTA-color: rgba( 119, 38, 194, 1 ); /* purple-700 */
+}
