@@ -3,7 +3,7 @@ date: 2020-11-23T12:59:49+01:00
 title: happyDomain
 description: "L'interface des noms de domaine."
 author: nemunaire
-archetype: home
+type: home
 ---
 
 happyDomain est une interface qui centralise vos noms de domaines et réduit les points de friction habituels.

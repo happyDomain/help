@@ -2,7 +2,7 @@
 date: 2026-06-11T09:00:00+02:00
 title: Checkers
 author: nemunaire
-archetype: chapter
+type: chapter
 weight: 35
 aliases:
     checkers

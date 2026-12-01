@@ -1,7 +1,7 @@
 ---
 date: 2021-01-12T21:38:49+02:00
 title: Installation and deployment
-archetype: chapter
+type: chapter
 weight: 40
 ---
 
