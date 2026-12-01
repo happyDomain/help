@@ -6,29 +6,24 @@ description: "Finally a simple interface for domain names."
 type: home
 ---
 
-HappyDomain is an interface that centralize your domain names and reduces the usual friction points.
-Our interface centralizes your domains and includes all the features you'd expect in 2025 for effortless domain management.
-
-We built HappyDomain because we want to save operational teams time by giving them superpowers:
-to have all the power of domain names, without having to read and learn all the new standards, by staying focused on needs.
+HappyDomain brings all your domain names together in a single interface, whoever hosts them, and keeps an eye on them for you.
+We built it to give operational teams superpowers: all the power of DNS, without having to read every new RFC, while staying focused on what you need.
 
 Here's an overview of HappyDomain's main features:
 
-- consolidate domain names from over 45 domain name providers or authoritative servers,
-- abstract all technical complexity into a logical view,
-- group records by services/needs: email, website, delegation, load balancing, etc.
-- guide administrators with clear forms,
-- review the details of your changes before publishing, and pick exactly which ones to apply,
-- keep a history of changes and roll back to a previous zone state with a single click,
-- monitor your domains and services with automatic checks (expiration, DNSSEC, response time, etc.),
-- get notified as soon as a check changes state,
-- check whether a domain is available for registration and inspect any domain (WHOIS, DNS resolver),
-- import/export the zone as a standard file (BIND format),
-- keep track of actions for later auditing,
-- automate tasks via a REST API.
+- **All your domains in one place**: over 55 [hosting providers and authoritative servers]({{% relref "/pages/provider-list" %}}), or [any public domain to monitor read-only]({{% relref "/pages/monitor-external-domain" %}}).
+- **A zone organized by [services]({{% relref "/pages/services" %}})**: email, website, delegation, domain verifications, etc., with clear forms that [flag mistakes]({{% relref "/pages/compliance" %}}) (SPF, DKIM, DMARC, etc.) before you publish.
+- **Changes under control**: [review every modification and pick the ones to apply]({{% relref "/pages/publish-changes" %}}), then roll back to a previous state from the [history]({{% relref "/pages/domain-history" %}}).
+- **Continuous monitoring**: around forty [automatic checks]({{% relref "/reference/checkers" %}}) (expiration, DNSSEC, TLS, email, ping, etc.), a [dashboard]({{% relref "/pages/checks" %}}) showing what needs your attention, and the history of every metric.
+- **[Alerts]({{% relref "/pages/notifications" %}})** by email, webhook or UnifiedPush as soon as a check changes state.
+- **A [watchlist]({{% relref "/pages/domain-availability" %}})** to follow the life cycle of a domain you don't own yet, along with inspection tools ([WHOIS/RDAP]({{% relref "/pages/domain-availability#whois-lookup" %}}), [DNS resolver]({{% relref "/pages/domain-availability#dns-resolver" %}})).
+- **[Zone templates]({{% relref "/pages/zone-templates" %}})** to set up a new domain in a few clicks.
+- **Hosting of [companion files]({{% relref "/pages/hosted-files" %}})**: MTA-STS policy, BIMI logo, mail client autoconfiguration.
+- **Your secrets under your control**: credentials encrypted in the [keystore of your choice]({{% relref "/pages/keystores" %}}) (passphrase, HashiCorp Vault, etc.).
+- **Open and scriptable**: [BIND import/export]({{% relref "/pages/import-export" %}}), [audit log]({{% relref "/pages/domain-logs" %}}) and [REST API]({{% relref "/pages/api-keys" %}}).
 
 We are a free and open source project: you can use the official interface available at [`www.happydomain.org`](https://www.happydomain.org/), or install it at home.
-The source code is available on [framagit](https://framagit.org/happyDomain/), [GitLab](https://gitlab.com/happyDomain/) or [GitHub](https://github.com/happyDomain/): you can consult it, copy it, give your opinion, report bugs or make modifications, as you wish.
+The source code is available on [Codeberg](https://codeberg.org/happyDomain/), [framagit](https://framagit.org/happyDomain/), [GitLab](https://gitlab.com/happyDomain/) or [GitHub](https://github.com/happyDomain/): you can consult it, copy it, give your opinion, report bugs or make modifications, as you wish.
 
 ![A domain dashboard in HappyDomain: a failing ping check, with the history of its measurements](https://www.happydomain.org/img/screenshots/checks-dashboard.webp)
 
